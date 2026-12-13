@@ -1,0 +1,13 @@
+model,control,augmented,days,unchanged_position,flat_to_active,active_to_flat,long_to_short,short_to_long,opposite_forecast_sign
+ridge,news_metadata,finbert,128,102,6,2,4,14,23
+ridge,news_metadata,crudebert,128,102,7,2,7,10,21
+ridge,price_only,finbert,128,49,16,5,37,21,70
+ridge,price_only,crudebert,128,48,15,3,45,17,76
+gru,news_metadata,finbert,128,87,30,11,0,0,7
+gru,news_metadata,crudebert,128,100,12,16,0,0,7
+gru,price_only,finbert,128,75,41,9,0,3,10
+gru,price_only,crudebert,128,94,19,10,0,5,20
+bigru,news_metadata,finbert,128,118,7,3,0,0,6
+bigru,news_metadata,crudebert,128,108,5,11,3,1,11
+bigru,price_only,finbert,128,99,11,5,11,2,25
+bigru,price_only,crudebert,128,97,8,12,6,5,20

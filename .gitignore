@@ -1,0 +1,10 @@
+**/.env
+**/.env.*
+**/.venv/
+**/__pycache__/
+*.pyc
+*.doc
+*.docx
+*.odt
+/crude_sentiment/docs/manuscript/
+/crude_sentiment/data/local_only/

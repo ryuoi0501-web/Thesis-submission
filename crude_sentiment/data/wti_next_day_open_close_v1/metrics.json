@@ -1,0 +1,5350 @@
+{
+  "execution": "next exchange session open to that same session close",
+  "ohlc_source": "Guillem Servera, Oil, Gas & Other Fuels Futures Data, Kaggle fuels-futures-data version 191, individual_data/Crude_Oil_data.csv",
+  "ohlc_sha256": "8baff5b7d3ae24f20a2d91476146de84c75c7c4d042cc3c6d99b645c5bd4fb2f",
+  "previous_test_sha256": {
+    "data/wti_next_day_sentiment_trades_v1/frozen.json": "cee129ecc72408bcf56f17b0f2bbf578ddf8ad8e290a8d64f1b71666b696058c",
+    "data/wti_next_day_sentiment_trades_v1/test.json": "12e9ac9a3235b71343aed3ba3b37cf5654302db9317ccdab6a4e58b925d47f10",
+    "data/wti_next_day_sentiment_trades_v1/test_daily.csv": "0c9394d26f6cb478b74f217cb4e7972c40bdd72d5ac27ab3ee7bb19c163db185"
+  },
+  "code_sha256": "b35c714e6b8e2fda1433e1dafc150cabf676496056343ff936fdc03f40e972a5",
+  "barrels": 1000,
+  "reference_cost_bps_per_side": 3.3,
+  "threshold_multiplier": 1.0,
+  "eligible_sessions": 128,
+  "first_decision": "2023-10-02",
+  "execution_span": [
+    "2023-10-03",
+    "2024-04-05"
+  ],
+  "complete_nonempty_news_sessions": 100,
+  "close_matches_eia_to_cent": 128,
+  "close_mismatch_sessions": [],
+  "models": {
+    "ridge": {
+      "price_only": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 112,
+            "long_count": 78,
+            "short_count": 34,
+            "gross_usd": 35400.00000000005,
+            "cost_usd": 0.0,
+            "net_usd": 35400.00000000005,
+            "mean_net_usd_per_eligible_day": 276.5625000000004,
+            "max_drawdown_usd": 8100.000000000007,
+            "win_rate_active": 0.5982142857142857,
+            "no_trade_days": 16,
+            "winning_trades": 67,
+            "losing_trades": 45,
+            "flat_trades": 0,
+            "profit_factor": 1.7233346955455673,
+            "mean_net_per_trade_usd": 316.071428571429,
+            "mean_win_usd": 1258.8059701492539,
+            "mean_loss_usd": -1087.5555555555547,
+            "stdev_daily_net_usd": 1390.70334977903,
+            "long_net_usd": 15629.999999999996,
+            "short_net_usd": 19770.000000000055,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5200.000000000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3699.9999999999886
+            },
+            "net_ex_best_day_usd": 30200.000000000047,
+            "half_net_usd": [
+              19240.000000000025,
+              16160.000000000025
+            ],
+            "monthly_net_usd": {
+              "2023-10": 18830.000000000025,
+              "2023-11": -929.9999999999922,
+              "2023-12": 4869.999999999991,
+              "2024-01": 49.999999999983174,
+              "2024-02": 5719.999999999998,
+              "2024-03": 4230.000000000033,
+              "2024-04": 2630.00000000001
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 19,
+                  "0": 12,
+                  "1": 30
+                },
+                "1": {
+                  "-1": 15,
+                  "0": 4,
+                  "1": 48
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5234375,
+              "abstention_rate_nonflat_actual": 0.125,
+              "up": {
+                "support": 67,
+                "precision": 0.6153846153846154,
+                "recall": 0.7164179104477612,
+                "f1": 0.6620689655172414
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5588235294117647,
+                "recall": 0.3114754098360656,
+                "f1": 0.4
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 112,
+            "long_count": 78,
+            "short_count": 34,
+            "gross_usd": 35400.00000000005,
+            "cost_usd": 5789.3748,
+            "net_usd": 29610.62520000005,
+            "mean_net_usd_per_eligible_day": 231.3330093750004,
+            "max_drawdown_usd": 9458.885500000026,
+            "win_rate_active": 0.5892857142857143,
+            "no_trade_days": 16,
+            "winning_trades": 66,
+            "losing_trades": 46,
+            "flat_trades": 0,
+            "profit_factor": 1.5777874385422823,
+            "mean_net_per_trade_usd": 264.38058214285763,
+            "mean_win_usd": 1225.1352621212122,
+            "mean_loss_usd": -1114.0935239130429,
+            "stdev_daily_net_usd": 1388.9240334075735,
+            "long_net_usd": 11613.553499999996,
+            "short_net_usd": 17997.071700000055,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5142.698800000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3749.3349999999887
+            },
+            "net_ex_best_day_usd": 24467.926400000048,
+            "half_net_usd": [
+              16535.511400000025,
+              13075.113800000025
+            ],
+            "monthly_net_usd": {
+              "2023-10": 17755.661900000025,
+              "2023-11": -1750.8848999999925,
+              "2023-12": 4154.880099999991,
+              "2024-01": -877.7125000000166,
+              "2024-02": 4810.104199999999,
+              "2024-03": 3170.0499000000327,
+              "2024-04": 2348.52650000001
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 19,
+                  "0": 12,
+                  "1": 30
+                },
+                "1": {
+                  "-1": 15,
+                  "0": 4,
+                  "1": 48
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5234375,
+              "abstention_rate_nonflat_actual": 0.125,
+              "up": {
+                "support": 67,
+                "precision": 0.6153846153846154,
+                "recall": 0.7164179104477612,
+                "f1": 0.6620689655172414
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5588235294117647,
+                "recall": 0.3114754098360656,
+                "f1": 0.4
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 112,
+            "long_count": 78,
+            "short_count": 34,
+            "gross_usd": 35400.00000000005,
+            "cost_usd": 11578.7496,
+            "net_usd": 23821.250400000048,
+            "mean_net_usd_per_eligible_day": 186.10351875000038,
+            "max_drawdown_usd": 10867.771000000015,
+            "win_rate_active": 0.5535714285714286,
+            "no_trade_days": 16,
+            "winning_trades": 62,
+            "losing_trades": 50,
+            "flat_trades": 0,
+            "profit_factor": 1.4431174189812108,
+            "mean_net_per_trade_usd": 212.68973571428614,
+            "mean_win_usd": 1251.283480645162,
+            "mean_loss_usd": -1075.1665079999993,
+            "stdev_daily_net_usd": 1387.3615893245196,
+            "long_net_usd": 7597.106999999995,
+            "short_net_usd": 16224.143400000054,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5085.397600000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3798.6699999999887
+            },
+            "net_ex_best_day_usd": 18735.852800000044,
+            "half_net_usd": [
+              13831.022800000024,
+              9990.227600000026
+            ],
+            "monthly_net_usd": {
+              "2023-10": 16681.323800000027,
+              "2023-11": -2571.7697999999923,
+              "2023-12": 3439.7601999999906,
+              "2024-01": -1805.4250000000166,
+              "2024-02": 3900.2083999999986,
+              "2024-03": 2110.0998000000327,
+              "2024-04": 2067.05300000001
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 19,
+                  "0": 12,
+                  "1": 30
+                },
+                "1": {
+                  "-1": 15,
+                  "0": 4,
+                  "1": 48
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5234375,
+              "abstention_rate_nonflat_actual": 0.125,
+              "up": {
+                "support": 67,
+                "precision": 0.6153846153846154,
+                "recall": 0.7164179104477612,
+                "f1": 0.6620689655172414
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5588235294117647,
+                "recall": 0.3114754098360656,
+                "f1": 0.4
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 91,
+          "long_count": 63,
+          "short_count": 28,
+          "gross_usd": 27299.99999999997,
+          "cost_usd": 4700.5199999999995,
+          "net_usd": 22599.47999999997,
+          "mean_net_usd_per_eligible_day": 225.9947999999997,
+          "max_drawdown_usd": 8387.357400000008,
+          "win_rate_active": 0.5934065934065934,
+          "no_trade_days": 9,
+          "winning_trades": 54,
+          "losing_trades": 37,
+          "flat_trades": 0,
+          "profit_factor": 1.5089814684321703,
+          "mean_net_per_trade_usd": 248.3459340659338,
+          "mean_win_usd": 1240.7566814814802,
+          "mean_loss_usd": -1200.0373189189188,
+          "stdev_daily_net_usd": 1460.6567062507402,
+          "long_net_usd": 9091.82549999994,
+          "short_net_usd": 13507.654500000028,
+          "best_day": {
+            "decision_date": "2023-10-04",
+            "net_usd": 5142.698800000003
+          },
+          "worst_day": {
+            "decision_date": "2023-11-16",
+            "net_usd": -3749.3349999999887
+          },
+          "net_ex_best_day_usd": 17456.78119999997,
+          "half_net_usd": [
+            13999.929299999989,
+            8599.550699999982
+          ],
+          "monthly_net_usd": {
+            "2023-10": 15037.232200000011,
+            "2023-11": -4213.958400000009,
+            "2023-12": 4553.545199999985,
+            "2024-01": -42.0374000000275,
+            "2024-02": 2392.341399999994,
+            "2024-03": 2523.830500000005,
+            "2024-04": 2348.52650000001
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 16,
+                "0": 7,
+                "1": 24
+              },
+              "1": {
+                "-1": 12,
+                "0": 2,
+                "1": 39
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.55,
+            "abstention_rate_nonflat_actual": 0.09,
+            "up": {
+              "support": 53,
+              "precision": 0.6190476190476191,
+              "recall": 0.7358490566037735,
+              "f1": 0.6724137931034483
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.5714285714285714,
+              "recall": 0.3404255319148936,
+              "f1": 0.4266666666666667
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.2657227519573644,
+          "mse": 2.5456139539607268,
+          "rmse": 1.5954980269372716,
+          "mean_error": 0.09749769689980892,
+          "mape_percent": 1.6269951428081222,
+          "macro_f1": 0.5115016800206772,
+          "balanced_accuracy": 0.5238095238095238,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 23,
+                "0": 0,
+                "1": 40
+              },
+              "1": {
+                "-1": 20,
+                "0": 0,
+                "1": 43
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5238095238095238,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.5180722891566265,
+              "recall": 0.6825396825396826,
+              "f1": 0.589041095890411
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.5348837209302325,
+              "recall": 0.36507936507936506,
+              "f1": 0.4339622641509434
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": 24603.90869999997,
+        "removed_signed_overnight_gross_usd": -5010.000000000076,
+        "difference_in_net_usd": 5006.716500000079
+      },
+      "news_metadata": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 119,
+            "long_count": 49,
+            "short_count": 70,
+            "gross_usd": 30779.99999999996,
+            "cost_usd": 0.0,
+            "net_usd": 30779.99999999996,
+            "mean_net_usd_per_eligible_day": 240.4687499999997,
+            "max_drawdown_usd": 14039.999999999989,
+            "win_rate_active": 0.5546218487394958,
+            "no_trade_days": 9,
+            "winning_trades": 66,
+            "losing_trades": 53,
+            "flat_trades": 0,
+            "profit_factor": 1.5332640332640322,
+            "mean_net_per_trade_usd": 258.65546218487356,
+            "mean_win_usd": 1340.9090909090905,
+            "mean_loss_usd": -1089.0566037735855,
+            "stdev_daily_net_usd": 1468.3012088671155,
+            "long_net_usd": 7449.999999999946,
+            "short_net_usd": 23330.000000000015,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5200.000000000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-07",
+              "net_usd": -3560.0000000000023
+            },
+            "net_ex_best_day_usd": 25579.999999999956,
+            "half_net_usd": [
+              35119.99999999998,
+              -4340.0000000000155
+            ],
+            "monthly_net_usd": {
+              "2023-10": 17089.99999999999,
+              "2023-11": 4919.999999999987,
+              "2023-12": 16640.0,
+              "2024-01": -4210.000000000007,
+              "2024-02": -860.0000000000136,
+              "2024-03": -3169.9999999999873,
+              "2024-04": 369.9999999999902
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 2,
+                  "1": 21
+                },
+                "1": {
+                  "-1": 32,
+                  "0": 7,
+                  "1": 28
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.515625,
+              "abstention_rate_nonflat_actual": 0.0703125,
+              "up": {
+                "support": 67,
+                "precision": 0.5714285714285714,
+                "recall": 0.417910447761194,
+                "f1": 0.4827586206896552
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5428571428571428,
+                "recall": 0.6229508196721312,
+                "f1": 0.5801526717557252
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 119,
+            "long_count": 49,
+            "short_count": 70,
+            "gross_usd": 30779.99999999996,
+            "cost_usd": 6130.4958,
+            "net_usd": 24649.50419999996,
+            "mean_net_usd_per_eligible_day": 192.57425156249968,
+            "max_drawdown_usd": 15382.858100000012,
+            "win_rate_active": 0.5462184873949579,
+            "no_trade_days": 9,
+            "winning_trades": 65,
+            "losing_trades": 54,
+            "flat_trades": 0,
+            "profit_factor": 1.407671581516839,
+            "mean_net_per_trade_usd": 207.1386907563022,
+            "mean_win_usd": 1309.4404015384614,
+            "mean_loss_usd": -1119.7059611111117,
+            "stdev_daily_net_usd": 1467.602262944412,
+            "long_net_usd": 4924.684899999946,
+            "short_net_usd": 19724.819300000014,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5142.698800000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-07",
+              "net_usd": -3612.2390000000023
+            },
+            "net_ex_best_day_usd": 19506.805399999957,
+            "half_net_usd": [
+              32116.18819999998,
+              -7466.684000000019
+            ],
+            "monthly_net_usd": {
+              "2023-10": 16015.998499999989,
+              "2023-11": 3845.460599999987,
+              "2023-12": 15878.874800000001,
+              "2024-01": -5184.7573000000075,
+              "2024-02": -1818.3200000000138,
+              "2024-03": -4176.278899999987,
+              "2024-04": 88.52649999999028
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 2,
+                  "1": 21
+                },
+                "1": {
+                  "-1": 32,
+                  "0": 7,
+                  "1": 28
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.515625,
+              "abstention_rate_nonflat_actual": 0.0703125,
+              "up": {
+                "support": 67,
+                "precision": 0.5714285714285714,
+                "recall": 0.417910447761194,
+                "f1": 0.4827586206896552
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5428571428571428,
+                "recall": 0.6229508196721312,
+                "f1": 0.5801526717557252
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 119,
+            "long_count": 49,
+            "short_count": 70,
+            "gross_usd": 30779.99999999996,
+            "cost_usd": 12260.9916,
+            "net_usd": 18519.00839999996,
+            "mean_net_usd_per_eligible_day": 144.67975312499968,
+            "max_drawdown_usd": 17525.43660000001,
+            "win_rate_active": 0.5378151260504201,
+            "no_trade_days": 9,
+            "winning_trades": 64,
+            "losing_trades": 55,
+            "flat_trades": 0,
+            "profit_factor": 1.2926993290773008,
+            "mean_net_per_trade_usd": 155.62191932773078,
+            "mean_win_usd": 1277.949084375,
+            "mean_loss_usd": -1150.3587818181823,
+            "stdev_daily_net_usd": 1467.0289054920534,
+            "long_net_usd": 2399.3697999999463,
+            "short_net_usd": 16119.638600000013,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5085.397600000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-07",
+              "net_usd": -3664.4780000000023
+            },
+            "net_ex_best_day_usd": 13433.610799999955,
+            "half_net_usd": [
+              29112.376399999972,
+              -10593.368000000017
+            ],
+            "monthly_net_usd": {
+              "2023-10": 14941.99699999999,
+              "2023-11": 2770.9211999999875,
+              "2023-12": 15117.749600000001,
+              "2024-01": -6159.514600000008,
+              "2024-02": -2776.640000000014,
+              "2024-03": -5182.557799999987,
+              "2024-04": -192.94700000000978
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 2,
+                  "1": 21
+                },
+                "1": {
+                  "-1": 32,
+                  "0": 7,
+                  "1": 28
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.515625,
+              "abstention_rate_nonflat_actual": 0.0703125,
+              "up": {
+                "support": 67,
+                "precision": 0.5714285714285714,
+                "recall": 0.417910447761194,
+                "f1": 0.4827586206896552
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5428571428571428,
+                "recall": 0.6229508196721312,
+                "f1": 0.5801526717557252
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 91,
+          "long_count": 44,
+          "short_count": 47,
+          "gross_usd": 30239.999999999938,
+          "cost_usd": 4692.1776,
+          "net_usd": 25547.82239999994,
+          "mean_net_usd_per_eligible_day": 255.4782239999994,
+          "max_drawdown_usd": 11845.063000000013,
+          "win_rate_active": 0.5714285714285714,
+          "no_trade_days": 9,
+          "winning_trades": 52,
+          "losing_trades": 39,
+          "flat_trades": 0,
+          "profit_factor": 1.5725618596565538,
+          "mean_net_per_trade_usd": 280.7453010989004,
+          "mean_win_usd": 1349.384969230768,
+          "mean_loss_usd": -1144.1075897435903,
+          "stdev_daily_net_usd": 1471.4809691122994,
+          "long_net_usd": 6459.6032999999325,
+          "short_net_usd": 19088.219100000006,
+          "best_day": {
+            "decision_date": "2023-10-04",
+            "net_usd": 5142.698800000003
+          },
+          "worst_day": {
+            "decision_date": "2024-01-08",
+            "net_usd": -2787.612400000009
+          },
+          "net_ex_best_day_usd": 20405.123599999937,
+          "half_net_usd": [
+            27671.887899999943,
+            -2124.065500000009
+          ],
+          "monthly_net_usd": {
+            "2023-10": 14522.385099999976,
+            "2023-11": 3193.251599999979,
+            "2023-12": 11333.14089999999,
+            "2024-01": -5821.7140000000145,
+            "2024-02": 2294.7305999999853,
+            "2024-03": -62.49829999996723,
+            "2024-04": 88.52649999999028
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 27,
+                "0": 2,
+                "1": 18
+              },
+              "1": {
+                "-1": 20,
+                "0": 7,
+                "1": 26
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.53,
+            "abstention_rate_nonflat_actual": 0.09,
+            "up": {
+              "support": 53,
+              "precision": 0.5909090909090909,
+              "recall": 0.49056603773584906,
+              "f1": 0.5360824742268041
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.574468085106383,
+              "recall": 0.574468085106383,
+              "f1": 0.574468085106383
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.3452524847397576,
+          "mse": 2.7861119016730402,
+          "rmse": 1.6691650312875117,
+          "mean_error": -0.12432998392730954,
+          "mape_percent": 1.7225791914322344,
+          "macro_f1": 0.546218487394958,
+          "balanced_accuracy": 0.5476190476190476,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 38,
+                "0": 0,
+                "1": 25
+              },
+              "1": {
+                "-1": 32,
+                "0": 0,
+                "1": 31
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5476190476190477,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.5535714285714286,
+              "recall": 0.49206349206349204,
+              "f1": 0.5210084033613446
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.5428571428571428,
+              "recall": 0.6031746031746031,
+              "f1": 0.5714285714285714
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": 26753.22000000001,
+        "removed_signed_overnight_gross_usd": 2100.000000000051,
+        "difference_in_net_usd": -2103.715800000049
+      },
+      "finbert": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 123,
+            "long_count": 63,
+            "short_count": 60,
+            "gross_usd": 8229.999999999905,
+            "cost_usd": 0.0,
+            "net_usd": 8229.999999999905,
+            "mean_net_usd_per_eligible_day": 64.29687499999926,
+            "max_drawdown_usd": 12780.000000000015,
+            "win_rate_active": 0.5203252032520326,
+            "no_trade_days": 5,
+            "winning_trades": 64,
+            "losing_trades": 59,
+            "flat_trades": 0,
+            "profit_factor": 1.117036405005687,
+            "mean_net_per_trade_usd": 66.91056910569027,
+            "mean_win_usd": 1227.3437499999993,
+            "mean_loss_usd": -1191.8644067796617,
+            "stdev_daily_net_usd": 1492.5598597018843,
+            "long_net_usd": -1560.0000000000873,
+            "short_net_usd": 9789.999999999993,
+            "best_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": 4179.999999999993
+            },
+            "worst_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": -5200.000000000003
+            },
+            "net_ex_best_day_usd": 4049.9999999999127,
+            "half_net_usd": [
+              15299.999999999942,
+              -7070.000000000035
+            ],
+            "monthly_net_usd": {
+              "2023-10": 489.99999999996703,
+              "2023-11": 4199.99999999996,
+              "2023-12": 9740.00000000001,
+              "2024-01": -900.0000000000055,
+              "2024-02": -1060.0000000000023,
+              "2024-03": -4550.000000000039,
+              "2024-04": 310.00000000001637
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 30,
+                  "0": 2,
+                  "1": 29
+                },
+                "1": {
+                  "-1": 30,
+                  "0": 3,
+                  "1": 34
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5,
+              "abstention_rate_nonflat_actual": 0.0390625,
+              "up": {
+                "support": 67,
+                "precision": 0.5396825396825397,
+                "recall": 0.5074626865671642,
+                "f1": 0.5230769230769231
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5,
+                "recall": 0.4918032786885246,
+                "f1": 0.49586776859504134
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 123,
+            "long_count": 63,
+            "short_count": 60,
+            "gross_usd": 8229.999999999905,
+            "cost_usd": 6321.6548999999995,
+            "net_usd": 1908.3450999999052,
+            "mean_net_usd_per_eligible_day": 14.90894609374926,
+            "max_drawdown_usd": 13857.083800000042,
+            "win_rate_active": 0.5203252032520326,
+            "no_trade_days": 5,
+            "winning_trades": 64,
+            "losing_trades": 59,
+            "flat_trades": 0,
+            "profit_factor": 1.026011645210448,
+            "mean_net_per_trade_usd": 15.515000813007429,
+            "mean_win_usd": 1176.1464671874992,
+            "mean_loss_usd": -1243.4750644067806,
+            "stdev_daily_net_usd": 1492.8315131990894,
+            "long_net_usd": -4811.265600000087,
+            "short_net_usd": 6719.610699999992,
+            "best_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": 4123.503999999993
+            },
+            "worst_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": -5257.301200000003
+            },
+            "net_ex_best_day_usd": -2215.1589000000877,
+            "half_net_usd": [
+              12153.92519999994,
+              -10245.580100000036
+            ],
+            "monthly_net_usd": {
+              "2023-10": -580.7411000000334,
+              "2023-11": 3125.46059999996,
+              "2023-12": 8833.351400000009,
+              "2024-01": -1923.0066000000052,
+              "2024-02": -2018.9668000000024,
+              "2024-03": -5556.278900000039,
+              "2024-04": 28.526500000016426
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 30,
+                  "0": 2,
+                  "1": 29
+                },
+                "1": {
+                  "-1": 30,
+                  "0": 3,
+                  "1": 34
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5,
+              "abstention_rate_nonflat_actual": 0.0390625,
+              "up": {
+                "support": 67,
+                "precision": 0.5396825396825397,
+                "recall": 0.5074626865671642,
+                "f1": 0.5230769230769231
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5,
+                "recall": 0.4918032786885246,
+                "f1": 0.49586776859504134
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 123,
+            "long_count": 63,
+            "short_count": 60,
+            "gross_usd": 8229.999999999905,
+            "cost_usd": 12643.309799999999,
+            "net_usd": -4413.309800000095,
+            "mean_net_usd_per_eligible_day": -34.47898281250074,
+            "max_drawdown_usd": 15494.167600000043,
+            "win_rate_active": 0.4878048780487805,
+            "no_trade_days": 5,
+            "winning_trades": 60,
+            "losing_trades": 63,
+            "flat_trades": 0,
+            "profit_factor": 0.942319160658174,
+            "mean_net_per_trade_usd": -35.88056747967555,
+            "mean_win_usd": 1201.6544933333325,
+            "mean_loss_usd": -1214.4853873015882,
+            "stdev_daily_net_usd": 1493.1767121444616,
+            "long_net_usd": -8062.531200000087,
+            "short_net_usd": 3649.2213999999926,
+            "best_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": 4067.0079999999925
+            },
+            "worst_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": -5314.6024000000025
+            },
+            "net_ex_best_day_usd": -8480.317800000088,
+            "half_net_usd": [
+              9007.85039999994,
+              -13421.160200000035
+            ],
+            "monthly_net_usd": {
+              "2023-10": -1651.4822000000327,
+              "2023-11": 2050.92119999996,
+              "2023-12": 7926.702800000009,
+              "2024-01": -2946.0132000000053,
+              "2024-02": -2977.9336000000026,
+              "2024-03": -6562.55780000004,
+              "2024-04": -252.94699999998363
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 30,
+                  "0": 2,
+                  "1": 29
+                },
+                "1": {
+                  "-1": 30,
+                  "0": 3,
+                  "1": 34
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5,
+              "abstention_rate_nonflat_actual": 0.0390625,
+              "up": {
+                "support": 67,
+                "precision": 0.5396825396825397,
+                "recall": 0.5074626865671642,
+                "f1": 0.5230769230769231
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5,
+                "recall": 0.4918032786885246,
+                "f1": 0.49586776859504134
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 95,
+          "long_count": 55,
+          "short_count": 40,
+          "gross_usd": 10849.999999999909,
+          "cost_usd": 4883.3367,
+          "net_usd": 5966.663299999909,
+          "mean_net_usd_per_eligible_day": 59.666632999999095,
+          "max_drawdown_usd": 10759.80570000003,
+          "win_rate_active": 0.5263157894736842,
+          "no_trade_days": 5,
+          "winning_trades": 50,
+          "losing_trades": 45,
+          "flat_trades": 0,
+          "profit_factor": 1.1065646749280098,
+          "mean_net_per_trade_usd": 62.80698210526222,
+          "mean_win_usd": 1239.1533759999986,
+          "mean_loss_usd": -1244.244566666667,
+          "stdev_daily_net_usd": 1507.4815103202532,
+          "long_net_usd": -1545.0092000000884,
+          "short_net_usd": 7511.672499999998,
+          "best_day": {
+            "decision_date": "2023-10-13",
+            "net_usd": 4123.503999999993
+          },
+          "worst_day": {
+            "decision_date": "2023-10-04",
+            "net_usd": -5257.301200000003
+          },
+          "net_ex_best_day_usd": 1843.1592999999166,
+          "half_net_usd": [
+            3129.6248999999243,
+            2837.0383999999835
+          ],
+          "monthly_net_usd": {
+            "2023-10": -2074.3545000000463,
+            "2023-11": 2293.251599999973,
+            "2023-12": 4287.617499999997,
+            "2024-01": 1420.036700000006,
+            "2024-02": 1454.0837999999821,
+            "2024-03": -1442.4983000000195,
+            "2024-04": 28.526500000016426
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 20,
+                "0": 2,
+                "1": 25
+              },
+              "1": {
+                "-1": 20,
+                "0": 3,
+                "1": 30
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.5,
+            "abstention_rate_nonflat_actual": 0.05,
+            "up": {
+              "support": 53,
+              "precision": 0.5454545454545454,
+              "recall": 0.5660377358490566,
+              "f1": 0.5555555555555556
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.5,
+              "recall": 0.425531914893617,
+              "f1": 0.45977011494252873
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.4486860742815766,
+          "mse": 3.2565934930754206,
+          "rmse": 1.804603417118404,
+          "mean_error": 0.036613402159418884,
+          "mape_percent": 1.8603447414161354,
+          "macro_f1": 0.49193548387096775,
+          "balanced_accuracy": 0.49206349206349204,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 30,
+                "0": 0,
+                "1": 33
+              },
+              "1": {
+                "-1": 31,
+                "0": 0,
+                "1": 32
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.49206349206349204,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.49230769230769234,
+              "recall": 0.5079365079365079,
+              "f1": 0.5
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.4918032786885246,
+              "recall": 0.47619047619047616,
+              "f1": 0.4838709677419355
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": -327.371500000035,
+        "removed_signed_overnight_gross_usd": -2239.999999999938,
+        "difference_in_net_usd": 2235.71659999994
+      },
+      "crudebert": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 124,
+            "long_count": 52,
+            "short_count": 72,
+            "gross_usd": 20799.99999999994,
+            "cost_usd": 0.0,
+            "net_usd": 20799.99999999994,
+            "mean_net_usd_per_eligible_day": 162.49999999999955,
+            "max_drawdown_usd": 16920.000000000004,
+            "win_rate_active": 0.5403225806451613,
+            "no_trade_days": 4,
+            "winning_trades": 67,
+            "losing_trades": 57,
+            "flat_trades": 0,
+            "profit_factor": 1.3285939968404414,
+            "mean_net_per_trade_usd": 167.74193548387046,
+            "mean_win_usd": 1255.2238805970144,
+            "mean_loss_usd": -1110.5263157894742,
+            "stdev_daily_net_usd": 1472.854104315301,
+            "long_net_usd": 1299.9999999999266,
+            "short_net_usd": 19500.000000000015,
+            "best_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": 4179.999999999993
+            },
+            "worst_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": -5200.000000000003
+            },
+            "net_ex_best_day_usd": 16619.99999999995,
+            "half_net_usd": [
+              31679.999999999993,
+              -10880.000000000053
+            ],
+            "monthly_net_usd": {
+              "2023-10": 3409.9999999999973,
+              "2023-11": 12700.000000000004,
+              "2023-12": 14699.999999999989,
+              "2024-01": 3030.000000000001,
+              "2024-02": -4640.000000000015,
+              "2024-03": -6910.000000000011,
+              "2024-04": -1490.0000000000234
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 0,
+                  "1": 23
+                },
+                "1": {
+                  "-1": 34,
+                  "0": 4,
+                  "1": 29
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5234375,
+              "abstention_rate_nonflat_actual": 0.03125,
+              "up": {
+                "support": 67,
+                "precision": 0.5576923076923077,
+                "recall": 0.43283582089552236,
+                "f1": 0.48739495798319327
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5277777777777778,
+                "recall": 0.6229508196721312,
+                "f1": 0.5714285714285714
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 124,
+            "long_count": 52,
+            "short_count": 72,
+            "gross_usd": 20799.99999999994,
+            "cost_usd": 6386.9057999999995,
+            "net_usd": 14413.094199999941,
+            "mean_net_usd_per_eligible_day": 112.60229843749954,
+            "max_drawdown_usd": 18488.094100000024,
+            "win_rate_active": 0.532258064516129,
+            "no_trade_days": 4,
+            "winning_trades": 66,
+            "losing_trades": 58,
+            "flat_trades": 0,
+            "profit_factor": 1.2174764669797449,
+            "mean_net_per_trade_usd": 116.23463064516082,
+            "mean_win_usd": 1222.5358287878787,
+            "mean_loss_usd": -1142.6598362068976,
+            "stdev_daily_net_usd": 1473.112383178301,
+            "long_net_usd": -1388.292200000074,
+            "short_net_usd": 15801.386400000016,
+            "best_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": 4123.503999999993
+            },
+            "worst_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": -5257.301200000003
+            },
+            "net_ex_best_day_usd": 10289.590199999948,
+            "half_net_usd": [
+              28525.265999999996,
+              -14112.171800000051
+            ],
+            "monthly_net_usd": {
+              "2023-10": 2279.9380999999967,
+              "2023-11": 11674.584400000003,
+              "2023-12": 13794.889199999989,
+              "2024-01": 2055.2427000000016,
+              "2024-02": -5650.136600000015,
+              "2024-03": -7969.95010000001,
+              "2024-04": -1771.4735000000235
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 0,
+                  "1": 23
+                },
+                "1": {
+                  "-1": 34,
+                  "0": 4,
+                  "1": 29
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5234375,
+              "abstention_rate_nonflat_actual": 0.03125,
+              "up": {
+                "support": 67,
+                "precision": 0.5576923076923077,
+                "recall": 0.43283582089552236,
+                "f1": 0.48739495798319327
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5277777777777778,
+                "recall": 0.6229508196721312,
+                "f1": 0.5714285714285714
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 124,
+            "long_count": 52,
+            "short_count": 72,
+            "gross_usd": 20799.99999999994,
+            "cost_usd": 12773.811599999999,
+            "net_usd": 8026.188399999942,
+            "mean_net_usd_per_eligible_day": 62.704596874999545,
+            "max_drawdown_usd": 20290.04800000003,
+            "win_rate_active": 0.5161290322580645,
+            "no_trade_days": 4,
+            "winning_trades": 64,
+            "losing_trades": 60,
+            "flat_trades": 0,
+            "profit_factor": 1.1157222094655865,
+            "mean_net_per_trade_usd": 64.72732580645112,
+            "mean_win_usd": 1209.1181406249998,
+            "mean_loss_usd": -1155.956210000001,
+            "stdev_daily_net_usd": 1473.432629279963,
+            "long_net_usd": -4076.584400000073,
+            "short_net_usd": 12102.772800000015,
+            "best_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": 4067.0079999999925
+            },
+            "worst_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": -5314.6024000000025
+            },
+            "net_ex_best_day_usd": 3959.1803999999493,
+            "half_net_usd": [
+              25370.531999999992,
+              -17344.34360000005
+            ],
+            "monthly_net_usd": {
+              "2023-10": 1149.8761999999974,
+              "2023-11": 10649.168800000003,
+              "2023-12": 12889.778399999988,
+              "2024-01": 1080.4854000000014,
+              "2024-02": -6660.273200000015,
+              "2024-03": -9029.900200000011,
+              "2024-04": -2052.9470000000233
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 0,
+                  "1": 23
+                },
+                "1": {
+                  "-1": 34,
+                  "0": 4,
+                  "1": 29
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5234375,
+              "abstention_rate_nonflat_actual": 0.03125,
+              "up": {
+                "support": 67,
+                "precision": 0.5576923076923077,
+                "recall": 0.43283582089552236,
+                "f1": 0.48739495798319327
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5277777777777778,
+                "recall": 0.6229508196721312,
+                "f1": 0.5714285714285714
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 97,
+          "long_count": 47,
+          "short_count": 50,
+          "gross_usd": 17879.999999999938,
+          "cost_usd": 4997.7114,
+          "net_usd": 12882.28859999994,
+          "mean_net_usd_per_eligible_day": 128.8228859999994,
+          "max_drawdown_usd": 12553.782899999987,
+          "win_rate_active": 0.5463917525773195,
+          "no_trade_days": 3,
+          "winning_trades": 53,
+          "losing_trades": 44,
+          "flat_trades": 0,
+          "profit_factor": 1.2424500917588661,
+          "mean_net_per_trade_usd": 132.80709896907155,
+          "mean_win_usd": 1245.5861037735838,
+          "mean_loss_usd": -1207.5857931818182,
+          "stdev_daily_net_usd": 1514.1355860084238,
+          "long_net_usd": 417.89009999992317,
+          "short_net_usd": 12464.398500000016,
+          "best_day": {
+            "decision_date": "2023-10-13",
+            "net_usd": 4123.503999999993
+          },
+          "worst_day": {
+            "decision_date": "2023-10-04",
+            "net_usd": -5257.301200000003
+          },
+          "net_ex_best_day_usd": 8758.784599999948,
+          "half_net_usd": [
+            15431.841899999954,
+            -2549.5533000000155
+          ],
+          "monthly_net_usd": {
+            "2023-10": 786.3246999999837,
+            "2023-11": 6773.251599999991,
+            "2023-12": 9249.155299999977,
+            "2024-01": 5398.286000000013,
+            "2024-02": -3697.086000000012,
+            "2024-03": -3856.1694999999904,
+            "2024-04": -1771.4735000000235
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 27,
+                "0": 0,
+                "1": 20
+              },
+              "1": {
+                "-1": 23,
+                "0": 3,
+                "1": 27
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.54,
+            "abstention_rate_nonflat_actual": 0.03,
+            "up": {
+              "support": 53,
+              "precision": 0.574468085106383,
+              "recall": 0.5094339622641509,
+              "f1": 0.54
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.54,
+              "recall": 0.574468085106383,
+              "f1": 0.5567010309278351
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.4551506832009176,
+          "mse": 3.2467937072800277,
+          "rmse": 1.8018861526966756,
+          "mean_error": -0.27237657443154606,
+          "mape_percent": 1.8549816721510723,
+          "macro_f1": 0.537819377687832,
+          "balanced_accuracy": 0.5396825396825397,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 38,
+                "0": 0,
+                "1": 25
+              },
+              "1": {
+                "-1": 33,
+                "0": 0,
+                "1": 30
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5396825396825397,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.5454545454545454,
+              "recall": 0.47619047619047616,
+              "f1": 0.5084745762711864
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.5352112676056338,
+              "recall": 0.6031746031746031,
+              "f1": 0.5671641791044776
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": 16815.87280000006,
+        "removed_signed_overnight_gross_usd": 2400.000000000119,
+        "difference_in_net_usd": -2402.778600000118
+      }
+    },
+    "gru": {
+      "price_only": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 36,
+            "long_count": 0,
+            "short_count": 36,
+            "gross_usd": 3220.000000000041,
+            "cost_usd": 0.0,
+            "net_usd": 3220.000000000041,
+            "mean_net_usd_per_eligible_day": 25.15625000000032,
+            "max_drawdown_usd": 6519.999999999967,
+            "win_rate_active": 0.4444444444444444,
+            "no_trade_days": 92,
+            "winning_trades": 16,
+            "losing_trades": 20,
+            "flat_trades": 0,
+            "profit_factor": 1.1442006269592497,
+            "mean_net_per_trade_usd": 89.44444444444557,
+            "mean_win_usd": 1596.875000000001,
+            "mean_loss_usd": -1116.4999999999984,
+            "stdev_daily_net_usd": 895.6614450854732,
+            "long_net_usd": 0,
+            "short_net_usd": 3220.000000000041,
+            "best_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": 3699.9999999999886
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4179.999999999993
+            },
+            "net_ex_best_day_usd": -479.9999999999477,
+            "half_net_usd": [
+              -1799.9999999999688,
+              5020.00000000001
+            ],
+            "monthly_net_usd": {
+              "2023-10": -3389.9999999999864,
+              "2023-11": -829.9999999999983,
+              "2023-12": 2420.000000000016,
+              "2024-01": 2450.0000000000173,
+              "2024-02": 1609.9999999999995,
+              "2024-03": 1939.9999999999977,
+              "2024-04": -980.000000000004
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 16,
+                  "0": 45,
+                  "1": 0
+                },
+                "1": {
+                  "-1": 20,
+                  "0": 47,
+                  "1": 0
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.125,
+              "abstention_rate_nonflat_actual": 0.71875,
+              "up": {
+                "support": 67,
+                "precision": null,
+                "recall": 0.0,
+                "f1": 0.0
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.4444444444444444,
+                "recall": 0.26229508196721313,
+                "f1": 0.32989690721649484
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 36,
+            "long_count": 0,
+            "short_count": 36,
+            "gross_usd": 3220.000000000041,
+            "cost_usd": 1828.992,
+            "net_usd": 1391.0080000000407,
+            "mean_net_usd_per_eligible_day": 10.867250000000318,
+            "max_drawdown_usd": 7034.130599999985,
+            "win_rate_active": 0.4444444444444444,
+            "no_trade_days": 92,
+            "winning_trades": 16,
+            "losing_trades": 20,
+            "flat_trades": 0,
+            "profit_factor": 1.05958844770592,
+            "mean_net_per_trade_usd": 38.639111111112264,
+            "mean_win_usd": 1545.9120687500008,
+            "mean_loss_usd": -1167.1792549999986,
+            "stdev_daily_net_usd": 895.1627533963206,
+            "long_net_usd": 0,
+            "short_net_usd": 1391.0080000000407,
+            "best_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": 3650.6649999999886
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4236.495999999993
+            },
+            "net_ex_best_day_usd": -2259.656999999948,
+            "half_net_usd": [
+              -2951.87159999997,
+              4342.879600000009
+            ],
+            "monthly_net_usd": {
+              "2023-10": -3667.4540999999867,
+              "2023-11": -1281.7072999999984,
+              "2023-12": 1997.289800000016,
+              "2024-01": 2245.607900000017,
+              "2024-02": 1359.5134999999993,
+              "2024-03": 1831.9447999999977,
+              "2024-04": -1094.1866000000039
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 16,
+                  "0": 45,
+                  "1": 0
+                },
+                "1": {
+                  "-1": 20,
+                  "0": 47,
+                  "1": 0
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.125,
+              "abstention_rate_nonflat_actual": 0.71875,
+              "up": {
+                "support": 67,
+                "precision": null,
+                "recall": 0.0,
+                "f1": 0.0
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.4444444444444444,
+                "recall": 0.26229508196721313,
+                "f1": 0.32989690721649484
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 36,
+            "long_count": 0,
+            "short_count": 36,
+            "gross_usd": 3220.000000000041,
+            "cost_usd": 3657.984,
+            "net_usd": -437.9839999999589,
+            "mean_net_usd_per_eligible_day": -3.4217499999996788,
+            "max_drawdown_usd": 7708.261199999986,
+            "win_rate_active": 0.4444444444444444,
+            "no_trade_days": 92,
+            "winning_trades": 16,
+            "losing_trades": 20,
+            "flat_trades": 0,
+            "profit_factor": 0.9820182723853544,
+            "mean_net_per_trade_usd": -12.16622222222113,
+            "mean_win_usd": 1494.9491375000007,
+            "mean_loss_usd": -1217.8585099999987,
+            "stdev_daily_net_usd": 895.2547363413497,
+            "long_net_usd": 0,
+            "short_net_usd": -437.9839999999589,
+            "best_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": 3601.3299999999886
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4292.991999999993
+            },
+            "net_ex_best_day_usd": -4039.3139999999476,
+            "half_net_usd": [
+              -4103.743199999969,
+              3665.7592000000104
+            ],
+            "monthly_net_usd": {
+              "2023-10": -3944.9081999999867,
+              "2023-11": -1733.4145999999985,
+              "2023-12": 1574.579600000016,
+              "2024-01": 2041.2158000000168,
+              "2024-02": 1109.0269999999996,
+              "2024-03": 1723.8895999999977,
+              "2024-04": -1208.3732000000039
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 16,
+                  "0": 45,
+                  "1": 0
+                },
+                "1": {
+                  "-1": 20,
+                  "0": 47,
+                  "1": 0
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.125,
+              "abstention_rate_nonflat_actual": 0.71875,
+              "up": {
+                "support": 67,
+                "precision": null,
+                "recall": 0.0,
+                "f1": 0.0
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.4444444444444444,
+                "recall": 0.26229508196721313,
+                "f1": 0.32989690721649484
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 28,
+          "long_count": 0,
+          "short_count": 28,
+          "gross_usd": 450.00000000001717,
+          "cost_usd": 1420.7259,
+          "net_usd": -970.7258999999833,
+          "mean_net_usd_per_eligible_day": -9.707258999999834,
+          "max_drawdown_usd": 5987.606999999994,
+          "win_rate_active": 0.39285714285714285,
+          "no_trade_days": 72,
+          "winning_trades": 11,
+          "losing_trades": 17,
+          "flat_trades": 0,
+          "profit_factor": 0.9491052880732406,
+          "mean_net_per_trade_usd": -34.66878214285656,
+          "mean_win_usd": 1645.681036363636,
+          "mean_loss_usd": -1121.9539588235286,
+          "stdev_daily_net_usd": 886.9616272365397,
+          "long_net_usd": 0,
+          "short_net_usd": -970.7258999999833,
+          "best_day": {
+            "decision_date": "2023-11-16",
+            "net_usd": 3650.6649999999886
+          },
+          "worst_day": {
+            "decision_date": "2023-10-13",
+            "net_usd": -4236.495999999993
+          },
+          "net_ex_best_day_usd": -4621.390899999972,
+          "half_net_usd": [
+            -1908.7335999999882,
+            938.0077000000052
+          ],
+          "monthly_net_usd": {
+            "2023-10": -3902.637799999993,
+            "2023-11": 2770.401199999996,
+            "2023-12": -776.4969999999913,
+            "2024-01": 306.32560000000774,
+            "2024-02": 1359.5134999999993,
+            "2024-03": 366.35520000000173,
+            "2024-04": -1094.1866000000039
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 11,
+                "0": 36,
+                "1": 0
+              },
+              "1": {
+                "-1": 17,
+                "0": 36,
+                "1": 0
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.11,
+            "abstention_rate_nonflat_actual": 0.72,
+            "up": {
+              "support": 53,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.39285714285714285,
+              "recall": 0.23404255319148937,
+              "f1": 0.29333333333333333
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.2785547351464628,
+          "mse": 2.5712112776683638,
+          "rmse": 1.603499696809564,
+          "mean_error": -0.026042523998767164,
+          "mape_percent": 1.6401337294874898,
+          "macro_f1": 0.3333333333333333,
+          "balanced_accuracy": 0.5,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 63,
+                "0": 0,
+                "1": 0
+              },
+              "1": {
+                "-1": 63,
+                "0": 0,
+                "1": 0
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": -3967.223199999986,
+        "removed_signed_overnight_gross_usd": -5360.000000000027,
+        "difference_in_net_usd": 5358.231200000027
+      },
+      "news_metadata": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 49,
+            "long_count": 8,
+            "short_count": 41,
+            "gross_usd": 10290.00000000002,
+            "cost_usd": 0.0,
+            "net_usd": 10290.00000000002,
+            "mean_net_usd_per_eligible_day": 80.39062500000016,
+            "max_drawdown_usd": 9470.0,
+            "win_rate_active": 0.4897959183673469,
+            "no_trade_days": 79,
+            "winning_trades": 24,
+            "losing_trades": 25,
+            "flat_trades": 0,
+            "profit_factor": 1.3537298040563779,
+            "mean_net_per_trade_usd": 210.00000000000037,
+            "mean_win_usd": 1640.8333333333323,
+            "mean_loss_usd": -1163.5999999999983,
+            "stdev_daily_net_usd": 1115.6421139978495,
+            "long_net_usd": -5360.000000000028,
+            "short_net_usd": 15650.000000000047,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5200.000000000003
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4179.999999999993
+            },
+            "net_ex_best_day_usd": 5090.000000000017,
+            "half_net_usd": [
+              9500.000000000015,
+              790.0000000000064
+            ],
+            "monthly_net_usd": {
+              "2023-10": 5019.999999999995,
+              "2023-11": 2159.999999999997,
+              "2023-12": 2320.000000000022,
+              "2024-01": -2119.99999999999,
+              "2024-02": 2170.000000000002,
+              "2024-03": 739.9999999999948,
+              "2024-04": 0.0
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 21,
+                  "0": 35,
+                  "1": 5
+                },
+                "1": {
+                  "-1": 20,
+                  "0": 44,
+                  "1": 3
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.1875,
+              "abstention_rate_nonflat_actual": 0.6171875,
+              "up": {
+                "support": 67,
+                "precision": 0.375,
+                "recall": 0.04477611940298507,
+                "f1": 0.08
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5121951219512195,
+                "recall": 0.3442622950819672,
+                "f1": 0.4117647058823529
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 49,
+            "long_count": 8,
+            "short_count": 41,
+            "gross_usd": 10290.00000000002,
+            "cost_usd": 2501.4429,
+            "net_usd": 7788.55710000002,
+            "mean_net_usd_per_eligible_day": 60.848102343750156,
+            "max_drawdown_usd": 9950.1335,
+            "win_rate_active": 0.46938775510204084,
+            "no_trade_days": 79,
+            "winning_trades": 23,
+            "losing_trades": 26,
+            "flat_trades": 0,
+            "profit_factor": 1.2563559972930909,
+            "mean_net_per_trade_usd": 158.95014489795963,
+            "mean_win_usd": 1659.5808217391295,
+            "mean_loss_usd": -1168.5308384615369,
+            "stdev_daily_net_usd": 1113.4535661389355,
+            "long_net_usd": -5777.139800000028,
+            "short_net_usd": 13565.696900000048,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5142.698800000003
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4236.495999999993
+            },
+            "net_ex_best_day_usd": 2645.858300000017,
+            "half_net_usd": [
+              7652.600600000014,
+              135.9565000000057
+            ],
+            "monthly_net_usd": {
+              "2023-10": 4398.656199999996,
+              "2023-11": 1498.1057999999966,
+              "2023-12": 1755.8386000000214,
+              "2024-01": -2518.1185999999902,
+              "2024-02": 2072.5477000000014,
+              "2024-03": 581.5273999999948,
+              "2024-04": 0.0
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 21,
+                  "0": 35,
+                  "1": 5
+                },
+                "1": {
+                  "-1": 20,
+                  "0": 44,
+                  "1": 3
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.1875,
+              "abstention_rate_nonflat_actual": 0.6171875,
+              "up": {
+                "support": 67,
+                "precision": 0.375,
+                "recall": 0.04477611940298507,
+                "f1": 0.08
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5121951219512195,
+                "recall": 0.3442622950819672,
+                "f1": 0.4117647058823529
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 49,
+            "long_count": 8,
+            "short_count": 41,
+            "gross_usd": 10290.00000000002,
+            "cost_usd": 5002.8858,
+            "net_usd": 5287.11420000002,
+            "mean_net_usd_per_eligible_day": 41.305579687500156,
+            "max_drawdown_usd": 10430.266999999998,
+            "win_rate_active": 0.4489795918367347,
+            "no_trade_days": 79,
+            "winning_trades": 22,
+            "losing_trades": 27,
+            "flat_trades": 0,
+            "profit_factor": 1.166714828038174,
+            "mean_net_per_trade_usd": 107.90028979591875,
+            "mean_win_usd": 1681.8470545454545,
+            "mean_loss_usd": -1174.5748518518508,
+            "stdev_daily_net_usd": 1111.8234633652112,
+            "long_net_usd": -6194.279600000028,
+            "short_net_usd": 11481.393800000047,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5085.397600000003
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4292.991999999993
+            },
+            "net_ex_best_day_usd": 201.71660000001702,
+            "half_net_usd": [
+              5805.201200000015,
+              -518.0869999999945
+            ],
+            "monthly_net_usd": {
+              "2023-10": 3777.312399999996,
+              "2023-11": 836.2115999999965,
+              "2023-12": 1191.6772000000217,
+              "2024-01": -2916.2371999999905,
+              "2024-02": 1975.0954000000015,
+              "2024-03": 423.0547999999947,
+              "2024-04": 0.0
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 21,
+                  "0": 35,
+                  "1": 5
+                },
+                "1": {
+                  "-1": 20,
+                  "0": 44,
+                  "1": 3
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.1875,
+              "abstention_rate_nonflat_actual": 0.6171875,
+              "up": {
+                "support": 67,
+                "precision": 0.375,
+                "recall": 0.04477611940298507,
+                "f1": 0.08
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5121951219512195,
+                "recall": 0.3442622950819672,
+                "f1": 0.4117647058823529
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 37,
+          "long_count": 0,
+          "short_count": 37,
+          "gross_usd": 9090.000000000045,
+          "cost_usd": 1885.1019,
+          "net_usd": 7204.898100000046,
+          "mean_net_usd_per_eligible_day": 72.04898100000045,
+          "max_drawdown_usd": 11971.559999999976,
+          "win_rate_active": 0.4594594594594595,
+          "no_trade_days": 63,
+          "winning_trades": 17,
+          "losing_trades": 20,
+          "flat_trades": 0,
+          "profit_factor": 1.306514375578634,
+          "mean_net_per_trade_usd": 194.72697567567693,
+          "mean_win_usd": 1806.5178882352936,
+          "mean_loss_usd": -1175.295299999997,
+          "stdev_daily_net_usd": 1120.6792895966946,
+          "long_net_usd": 0,
+          "short_net_usd": 7204.898100000046,
+          "best_day": {
+            "decision_date": "2023-10-04",
+            "net_usd": 5142.698800000003
+          },
+          "worst_day": {
+            "decision_date": "2023-10-13",
+            "net_usd": -4236.495999999993
+          },
+          "net_ex_best_day_usd": 2062.199300000043,
+          "half_net_usd": [
+            10637.928700000033,
+            -3433.0305999999896
+          ],
+          "monthly_net_usd": {
+            "2023-10": 6959.103900000013,
+            "2023-11": 4696.773000000008,
+            "2023-12": -1017.9481999999856,
+            "2024-01": -4639.540999999989,
+            "2024-02": 2090.5726000000004,
+            "2024-03": -884.0622000000011,
+            "2024-04": 0.0
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 17,
+                "0": 30,
+                "1": 0
+              },
+              "1": {
+                "-1": 20,
+                "0": 33,
+                "1": 0
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.17,
+            "abstention_rate_nonflat_actual": 0.63,
+            "up": {
+              "support": 53,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.4594594594594595,
+              "recall": 0.3617021276595745,
+              "f1": 0.40476190476190477
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.2756666588480583,
+          "mse": 2.5628262481813024,
+          "rmse": 1.6008829589265114,
+          "mean_error": -0.026697097260039326,
+          "mape_percent": 1.6365935420590778,
+          "macro_f1": 0.4615384615384615,
+          "balanced_accuracy": 0.5396825396825397,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 58,
+                "0": 0,
+                "1": 5
+              },
+              "1": {
+                "-1": 53,
+                "0": 0,
+                "1": 10
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5396825396825397,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.6666666666666666,
+              "recall": 0.15873015873015872,
+              "f1": 0.2564102564102564
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.5225225225225225,
+              "recall": 0.9206349206349206,
+              "f1": 0.6666666666666666
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": 3121.061799999991,
+        "removed_signed_overnight_gross_usd": -4670.00000000003,
+        "difference_in_net_usd": 4667.49530000003
+      },
+      "finbert": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 68,
+            "long_count": 3,
+            "short_count": 65,
+            "gross_usd": 16940.000000000055,
+            "cost_usd": 0.0,
+            "net_usd": 16940.000000000055,
+            "mean_net_usd_per_eligible_day": 132.34375000000043,
+            "max_drawdown_usd": 8900.000000000025,
+            "win_rate_active": 0.5147058823529411,
+            "no_trade_days": 60,
+            "winning_trades": 35,
+            "losing_trades": 33,
+            "flat_trades": 0,
+            "profit_factor": 1.4739787353105789,
+            "mean_net_per_trade_usd": 249.11764705882433,
+            "mean_win_usd": 1505.1428571428567,
+            "mean_loss_usd": -1083.030303030301,
+            "stdev_daily_net_usd": 1184.1848150441306,
+            "long_net_usd": 2779.999999999987,
+            "short_net_usd": 14160.000000000067,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5200.000000000003
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4179.999999999993
+            },
+            "net_ex_best_day_usd": 11740.000000000051,
+            "half_net_usd": [
+              23130.000000000036,
+              -6189.999999999983
+            ],
+            "monthly_net_usd": {
+              "2023-10": 9500.000000000027,
+              "2023-11": 9210.000000000007,
+              "2023-12": 4420.000000000002,
+              "2024-01": -3649.9999999999914,
+              "2024-02": -1859.999999999985,
+              "2024-03": -680.0000000000069,
+              "2024-04": 0.0
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 32,
+                  "0": 29,
+                  "1": 0
+                },
+                "1": {
+                  "-1": 33,
+                  "0": 31,
+                  "1": 3
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.2734375,
+              "abstention_rate_nonflat_actual": 0.46875,
+              "up": {
+                "support": 67,
+                "precision": 1.0,
+                "recall": 0.04477611940298507,
+                "f1": 0.08571428571428572
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.49230769230769234,
+                "recall": 0.5245901639344263,
+                "f1": 0.5079365079365079
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 68,
+            "long_count": 3,
+            "short_count": 65,
+            "gross_usd": 16940.000000000055,
+            "cost_usd": 3490.8192,
+            "net_usd": 13449.180800000055,
+            "mean_net_usd_per_eligible_day": 105.07172500000043,
+            "max_drawdown_usd": 10108.943099999997,
+            "win_rate_active": 0.5147058823529411,
+            "no_trade_days": 60,
+            "winning_trades": 35,
+            "losing_trades": 33,
+            "flat_trades": 0,
+            "profit_factor": 1.3593711554797447,
+            "mean_net_per_trade_usd": 197.7820705882361,
+            "mean_win_usd": 1453.5253885714283,
+            "mean_loss_usd": -1134.0669030303009,
+            "stdev_daily_net_usd": 1181.4933754081906,
+            "long_net_usd": 2628.345199999987,
+            "short_net_usd": 10820.835600000068,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5142.698800000003
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4236.495999999993
+            },
+            "net_ex_best_day_usd": 8306.48200000005,
+            "half_net_usd": [
+              21226.11450000004,
+              -7776.933699999983
+            ],
+            "monthly_net_usd": {
+              "2023-10": 8878.220600000028,
+              "2023-11": 8444.997300000008,
+              "2023-12": 3902.8966000000014,
+              "2024-01": -4192.364899999991,
+              "2024-02": -2370.3317999999854,
+              "2024-03": -1214.2370000000067,
+              "2024-04": 0.0
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 32,
+                  "0": 29,
+                  "1": 0
+                },
+                "1": {
+                  "-1": 33,
+                  "0": 31,
+                  "1": 3
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.2734375,
+              "abstention_rate_nonflat_actual": 0.46875,
+              "up": {
+                "support": 67,
+                "precision": 1.0,
+                "recall": 0.04477611940298507,
+                "f1": 0.08571428571428572
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.49230769230769234,
+                "recall": 0.5245901639344263,
+                "f1": 0.5079365079365079
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 68,
+            "long_count": 3,
+            "short_count": 65,
+            "gross_usd": 16940.000000000055,
+            "cost_usd": 6981.6384,
+            "net_usd": 9958.361600000055,
+            "mean_net_usd_per_eligible_day": 77.79970000000043,
+            "max_drawdown_usd": 11680.159799999994,
+            "win_rate_active": 0.4852941176470588,
+            "no_trade_days": 60,
+            "winning_trades": 33,
+            "losing_trades": 35,
+            "flat_trades": 0,
+            "profit_factor": 1.2545243953438947,
+            "mean_net_per_trade_usd": 146.44649411764786,
+            "mean_win_usd": 1487.3858606060608,
+            "mean_loss_usd": -1117.8677657142846,
+            "stdev_daily_net_usd": 1179.3614545501478,
+            "long_net_usd": 2476.6903999999868,
+            "short_net_usd": 7481.671200000068,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5085.397600000003
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4292.991999999993
+            },
+            "net_ex_best_day_usd": 4872.964000000052,
+            "half_net_usd": [
+              19322.229000000036,
+              -9363.867399999983
+            ],
+            "monthly_net_usd": {
+              "2023-10": 8256.441200000028,
+              "2023-11": 7679.994600000008,
+              "2023-12": 3385.793200000002,
+              "2024-01": -4734.729799999992,
+              "2024-02": -2880.663599999985,
+              "2024-03": -1748.474000000007,
+              "2024-04": 0.0
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 32,
+                  "0": 29,
+                  "1": 0
+                },
+                "1": {
+                  "-1": 33,
+                  "0": 31,
+                  "1": 3
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.2734375,
+              "abstention_rate_nonflat_actual": 0.46875,
+              "up": {
+                "support": 67,
+                "precision": 1.0,
+                "recall": 0.04477611940298507,
+                "f1": 0.08571428571428572
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.49230769230769234,
+                "recall": 0.5245901639344263,
+                "f1": 0.5079365079365079
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 58,
+          "long_count": 1,
+          "short_count": 57,
+          "gross_usd": 11780.000000000073,
+          "cost_usd": 2983.2726,
+          "net_usd": 8796.72740000007,
+          "mean_net_usd_per_eligible_day": 87.96727400000071,
+          "max_drawdown_usd": 13180.78259999998,
+          "win_rate_active": 0.4827586206896552,
+          "no_trade_days": 42,
+          "winning_trades": 28,
+          "losing_trades": 30,
+          "flat_trades": 0,
+          "profit_factor": 1.2563464848808683,
+          "mean_net_per_trade_usd": 151.66771379310472,
+          "mean_win_usd": 1539.7321035714288,
+          "mean_loss_usd": -1143.859049999998,
+          "stdev_daily_net_usd": 1269.8600207082784,
+          "long_net_usd": 1529.589199999998,
+          "short_net_usd": 7267.138200000073,
+          "best_day": {
+            "decision_date": "2023-10-04",
+            "net_usd": 5142.698800000003
+          },
+          "worst_day": {
+            "decision_date": "2023-10-13",
+            "net_usd": -4236.495999999993
+          },
+          "net_ex_best_day_usd": 3654.028600000068,
+          "half_net_usd": [
+            17052.23680000005,
+            -8255.509399999977
+          ],
+          "monthly_net_usd": {
+            "2023-10": 8878.220600000028,
+            "2023-11": 7346.241300000019,
+            "2023-12": 827.7749000000001,
+            "2024-01": -6313.787299999991,
+            "2024-02": 63.21890000001298,
+            "2024-03": -2004.9409999999982,
+            "2024-04": 0.0
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 27,
+                "0": 20,
+                "1": 0
+              },
+              "1": {
+                "-1": 30,
+                "0": 22,
+                "1": 1
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.28,
+            "abstention_rate_nonflat_actual": 0.42,
+            "up": {
+              "support": 53,
+              "precision": 1.0,
+              "recall": 0.018867924528301886,
+              "f1": 0.037037037037037035
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.47368421052631576,
+              "recall": 0.574468085106383,
+              "f1": 0.5192307692307693
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.27712067742832,
+          "mse": 2.5756383787866053,
+          "rmse": 1.6048795527349102,
+          "mean_error": -0.044522903948091,
+          "mape_percent": 1.638592875073832,
+          "macro_f1": 0.39722222222222225,
+          "balanced_accuracy": 0.5079365079365079,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 59,
+                "0": 0,
+                "1": 4
+              },
+              "1": {
+                "-1": 58,
+                "0": 0,
+                "1": 5
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5079365079365079,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.5555555555555556,
+              "recall": 0.07936507936507936,
+              "f1": 0.1388888888888889
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.5042735042735043,
+              "recall": 0.9365079365079365,
+              "f1": 0.6555555555555556
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": 7851.127800000033,
+        "removed_signed_overnight_gross_usd": -5600.000000000023,
+        "difference_in_net_usd": 5598.053000000022
+      },
+      "crudebert": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 45,
+            "long_count": 8,
+            "short_count": 37,
+            "gross_usd": 9409.999999999982,
+            "cost_usd": 0.0,
+            "net_usd": 9409.999999999982,
+            "mean_net_usd_per_eligible_day": 73.51562499999986,
+            "max_drawdown_usd": 8719.999999999998,
+            "win_rate_active": 0.4888888888888889,
+            "no_trade_days": 83,
+            "winning_trades": 22,
+            "losing_trades": 23,
+            "flat_trades": 0,
+            "profit_factor": 1.398054145516074,
+            "mean_net_per_trade_usd": 209.11111111111066,
+            "mean_win_usd": 1502.2727272727257,
+            "mean_loss_usd": -1027.826086956521,
+            "stdev_daily_net_usd": 959.8290446894837,
+            "long_net_usd": -1620.0000000000186,
+            "short_net_usd": 11030.000000000002,
+            "best_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": 3699.9999999999886
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4179.999999999993
+            },
+            "net_ex_best_day_usd": 5709.999999999993,
+            "half_net_usd": [
+              8569.999999999996,
+              839.9999999999886
+            ],
+            "monthly_net_usd": {
+              "2023-10": 2540.0000000000064,
+              "2023-11": 4959.99999999998,
+              "2023-12": 1070.0000000000075,
+              "2024-01": -1239.999999999995,
+              "2024-02": 1420.0000000000018,
+              "2024-03": 1639.9999999999864,
+              "2024-04": -980.000000000004
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 18,
+                  "0": 39,
+                  "1": 4
+                },
+                "1": {
+                  "-1": 19,
+                  "0": 44,
+                  "1": 4
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.171875,
+              "abstention_rate_nonflat_actual": 0.6484375,
+              "up": {
+                "support": 67,
+                "precision": 0.5,
+                "recall": 0.05970149253731343,
+                "f1": 0.10666666666666667
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.4864864864864865,
+                "recall": 0.29508196721311475,
+                "f1": 0.3673469387755102
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 45,
+            "long_count": 8,
+            "short_count": 37,
+            "gross_usd": 9409.999999999982,
+            "cost_usd": 2320.7019,
+            "net_usd": 7089.298099999982,
+            "mean_net_usd_per_eligible_day": 55.38514140624986,
+            "max_drawdown_usd": 9197.1734,
+            "win_rate_active": 0.4666666666666667,
+            "no_trade_days": 83,
+            "winning_trades": 21,
+            "losing_trades": 24,
+            "flat_trades": 0,
+            "profit_factor": 1.2853793007441616,
+            "mean_net_per_trade_usd": 157.53995777777735,
+            "mean_win_usd": 1520.5222380952364,
+            "mean_loss_usd": -1035.0695374999993,
+            "stdev_daily_net_usd": 957.5162669509689,
+            "long_net_usd": -2031.919200000019,
+            "short_net_usd": 9121.2173,
+            "best_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": 3650.6649999999886
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4236.495999999993
+            },
+            "net_ex_best_day_usd": 3438.633099999993,
+            "half_net_usd": [
+              7230.645499999994,
+              -141.34740000001148
+            ],
+            "monthly_net_usd": {
+              "2023-10": 2090.2958000000062,
+              "2023-11": 4445.3715999999795,
+              "2023-12": 694.9781000000075,
+              "2024-01": -1638.7983999999954,
+              "2024-02": 1168.5532000000017,
+              "2024-03": 1423.0843999999863,
+              "2024-04": -1094.1866000000039
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 18,
+                  "0": 39,
+                  "1": 4
+                },
+                "1": {
+                  "-1": 19,
+                  "0": 44,
+                  "1": 4
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.171875,
+              "abstention_rate_nonflat_actual": 0.6484375,
+              "up": {
+                "support": 67,
+                "precision": 0.5,
+                "recall": 0.05970149253731343,
+                "f1": 0.10666666666666667
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.4864864864864865,
+                "recall": 0.29508196721311475,
+                "f1": 0.3673469387755102
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 45,
+            "long_count": 8,
+            "short_count": 37,
+            "gross_usd": 9409.999999999982,
+            "cost_usd": 4641.4038,
+            "net_usd": 4768.596199999982,
+            "mean_net_usd_per_eligible_day": 37.25465781249986,
+            "max_drawdown_usd": 9674.3468,
+            "win_rate_active": 0.4444444444444444,
+            "no_trade_days": 83,
+            "winning_trades": 20,
+            "losing_trades": 25,
+            "flat_trades": 0,
+            "profit_factor": 1.182822127201362,
+            "mean_net_per_trade_usd": 105.96880444444403,
+            "mean_win_usd": 1542.592569999999,
+            "mean_loss_usd": -1043.330208,
+            "stdev_daily_net_usd": 955.8418535755935,
+            "long_net_usd": -2443.8384000000187,
+            "short_net_usd": 7212.4346000000005,
+            "best_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": 3601.3299999999886
+            },
+            "worst_day": {
+              "decision_date": "2023-10-13",
+              "net_usd": -4292.991999999993
+            },
+            "net_ex_best_day_usd": 1167.2661999999932,
+            "half_net_usd": [
+              5891.290999999993,
+              -1122.694800000011
+            ],
+            "monthly_net_usd": {
+              "2023-10": 1640.591600000006,
+              "2023-11": 3930.7431999999794,
+              "2023-12": 319.9562000000074,
+              "2024-01": -2037.596799999995,
+              "2024-02": 917.1064000000018,
+              "2024-03": 1206.1687999999863,
+              "2024-04": -1208.3732000000039
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 18,
+                  "0": 39,
+                  "1": 4
+                },
+                "1": {
+                  "-1": 19,
+                  "0": 44,
+                  "1": 4
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.171875,
+              "abstention_rate_nonflat_actual": 0.6484375,
+              "up": {
+                "support": 67,
+                "precision": 0.5,
+                "recall": 0.05970149253731343,
+                "f1": 0.10666666666666667
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.4864864864864865,
+                "recall": 0.29508196721311475,
+                "f1": 0.3673469387755102
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 33,
+          "long_count": 1,
+          "short_count": 32,
+          "gross_usd": 10570.000000000007,
+          "cost_usd": 1699.4109,
+          "net_usd": 8870.589100000007,
+          "mean_net_usd_per_eligible_day": 88.70589100000007,
+          "max_drawdown_usd": 9379.31349999999,
+          "win_rate_active": 0.48484848484848486,
+          "no_trade_days": 67,
+          "winning_trades": 16,
+          "losing_trades": 17,
+          "flat_trades": 0,
+          "profit_factor": 1.482763397333405,
+          "mean_net_per_trade_usd": 268.8057303030305,
+          "mean_win_usd": 1702.8249374999991,
+          "mean_loss_usd": -1080.8594058823517,
+          "stdev_daily_net_usd": 973.590168578458,
+          "long_net_usd": 1529.589199999998,
+          "short_net_usd": 7340.999900000009,
+          "best_day": {
+            "decision_date": "2023-11-16",
+            "net_usd": 3650.6649999999886
+          },
+          "worst_day": {
+            "decision_date": "2023-10-13",
+            "net_usd": -4236.495999999993
+          },
+          "net_ex_best_day_usd": 5219.924100000018,
+          "half_net_usd": [
+            10774.12900000001,
+            -1903.5399000000045
+          ],
+          "monthly_net_usd": {
+            "2023-10": 2435.112100000012,
+            "2023-11": 7644.038799999991,
+            "2023-12": 694.9781000000075,
+            "2024-01": -3760.220799999994,
+            "2024-02": 2318.487099999999,
+            "2024-03": 632.3803999999949,
+            "2024-04": -1094.1866000000039
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 15,
+                "0": 32,
+                "1": 0
+              },
+              "1": {
+                "-1": 17,
+                "0": 35,
+                "1": 1
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.16,
+            "abstention_rate_nonflat_actual": 0.67,
+            "up": {
+              "support": 53,
+              "precision": 1.0,
+              "recall": 0.018867924528301886,
+              "f1": 0.037037037037037035
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.46875,
+              "recall": 0.3191489361702128,
+              "f1": 0.379746835443038
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.2746909643989055,
+          "mse": 2.566072402179299,
+          "rmse": 1.6018965017064302,
+          "mean_error": -0.019907417213544276,
+          "mape_percent": 1.6352586290942384,
+          "macro_f1": 0.4395982783357245,
+          "balanced_accuracy": 0.5079365079365079,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 54,
+                "0": 0,
+                "1": 9
+              },
+              "1": {
+                "-1": 53,
+                "0": 0,
+                "1": 10
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5079365079365079,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.5263157894736842,
+              "recall": 0.15873015873015872,
+              "f1": 0.24390243902439024
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.5046728971962616,
+              "recall": 0.8571428571428571,
+              "f1": 0.6352941176470588
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": 2291.759900000043,
+        "removed_signed_overnight_gross_usd": -4799.99999999994,
+        "difference_in_net_usd": 4797.538199999939
+      }
+    },
+    "bigru": {
+      "price_only": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 116,
+            "long_count": 42,
+            "short_count": 74,
+            "gross_usd": 16769.999999999938,
+            "cost_usd": 0.0,
+            "net_usd": 16769.999999999938,
+            "mean_net_usd_per_eligible_day": 131.01562499999952,
+            "max_drawdown_usd": 8360.000000000013,
+            "win_rate_active": 0.5344827586206896,
+            "no_trade_days": 12,
+            "winning_trades": 62,
+            "losing_trades": 54,
+            "flat_trades": 0,
+            "profit_factor": 1.2720635950681365,
+            "mean_net_per_trade_usd": 144.56896551724085,
+            "mean_win_usd": 1264.6774193548385,
+            "mean_loss_usd": -1141.481481481482,
+            "stdev_daily_net_usd": 1447.4124835000334,
+            "long_net_usd": 3419.9999999999163,
+            "short_net_usd": 13350.000000000022,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5200.000000000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3699.9999999999886
+            },
+            "net_ex_best_day_usd": 11569.999999999935,
+            "half_net_usd": [
+              12989.999999999967,
+              3779.9999999999714
+            ],
+            "monthly_net_usd": {
+              "2023-10": 9820.000000000007,
+              "2023-11": -1880.0000000000095,
+              "2023-12": 5919.999999999973,
+              "2024-01": -2770.0000000000246,
+              "2024-02": 3880.0000000000095,
+              "2024-03": 4429.999999999993,
+              "2024-04": -2630.00000000001
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 5,
+                  "1": 18
+                },
+                "1": {
+                  "-1": 36,
+                  "0": 7,
+                  "1": 24
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.484375,
+              "abstention_rate_nonflat_actual": 0.09375,
+              "up": {
+                "support": 67,
+                "precision": 0.5714285714285714,
+                "recall": 0.3582089552238806,
+                "f1": 0.44036697247706424
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5135135135135135,
+                "recall": 0.6229508196721312,
+                "f1": 0.562962962962963
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 116,
+            "long_count": 42,
+            "short_count": 74,
+            "gross_usd": 16769.999999999938,
+            "cost_usd": 5966.3967,
+            "net_usd": 10803.603299999939,
+            "mean_net_usd_per_eligible_day": 84.40315078124952,
+            "max_drawdown_usd": 8819.815400000014,
+            "win_rate_active": 0.5258620689655172,
+            "no_trade_days": 12,
+            "winning_trades": 61,
+            "losing_trades": 55,
+            "flat_trades": 0,
+            "profit_factor": 1.1675819782653727,
+            "mean_net_per_trade_usd": 93.13451120689604,
+            "mean_win_usd": 1233.9536983606556,
+            "mean_loss_usd": -1172.137678181819,
+            "stdev_daily_net_usd": 1446.8735238171578,
+            "long_net_usd": 1299.7631999999157,
+            "short_net_usd": 9503.840100000023,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5142.698800000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3749.3349999999887
+            },
+            "net_ex_best_day_usd": 5660.904499999936,
+            "half_net_usd": [
+              9945.344099999966,
+              858.2591999999718
+            ],
+            "monthly_net_usd": {
+              "2023-10": 8742.503800000008,
+              "2023-11": -2799.1622000000098,
+              "2023-12": 4966.148199999973,
+              "2024-01": -3696.6829000000243,
+              "2024-02": 2920.525000000009,
+              "2024-03": 3581.744899999993,
+              "2024-04": -2911.4735000000096
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 5,
+                  "1": 18
+                },
+                "1": {
+                  "-1": 36,
+                  "0": 7,
+                  "1": 24
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.484375,
+              "abstention_rate_nonflat_actual": 0.09375,
+              "up": {
+                "support": 67,
+                "precision": 0.5714285714285714,
+                "recall": 0.3582089552238806,
+                "f1": 0.44036697247706424
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5135135135135135,
+                "recall": 0.6229508196721312,
+                "f1": 0.562962962962963
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 116,
+            "long_count": 42,
+            "short_count": 74,
+            "gross_usd": 16769.999999999938,
+            "cost_usd": 11932.7934,
+            "net_usd": 4837.206599999939,
+            "mean_net_usd_per_eligible_day": 37.79067656249952,
+            "max_drawdown_usd": 9798.383200000086,
+            "win_rate_active": 0.5086206896551724,
+            "no_trade_days": 12,
+            "winning_trades": 59,
+            "losing_trades": 57,
+            "flat_trades": 0,
+            "profit_factor": 1.071804278441375,
+            "mean_net_per_trade_usd": 41.70005689655119,
+            "mean_win_usd": 1223.7925050847455,
+            "mean_loss_usd": -1181.8693192982464,
+            "stdev_daily_net_usd": 1446.4981091954944,
+            "long_net_usd": -820.4736000000843,
+            "short_net_usd": 5657.6802000000225,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5085.397600000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3798.6699999999887
+            },
+            "net_ex_best_day_usd": -248.19100000006438,
+            "half_net_usd": [
+              6900.688199999964,
+              -2063.481600000029
+            ],
+            "monthly_net_usd": {
+              "2023-10": 7665.007600000008,
+              "2023-11": -3718.3244000000095,
+              "2023-12": 4012.2963999999733,
+              "2024-01": -4623.365800000024,
+              "2024-02": 1961.0500000000093,
+              "2024-03": 2733.489799999992,
+              "2024-04": -3192.9470000000097
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 5,
+                  "1": 18
+                },
+                "1": {
+                  "-1": 36,
+                  "0": 7,
+                  "1": 24
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.484375,
+              "abstention_rate_nonflat_actual": 0.09375,
+              "up": {
+                "support": 67,
+                "precision": 0.5714285714285714,
+                "recall": 0.3582089552238806,
+                "f1": 0.44036697247706424
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5135135135135135,
+                "recall": 0.6229508196721312,
+                "f1": 0.562962962962963
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 91,
+          "long_count": 33,
+          "short_count": 58,
+          "gross_usd": 16449.999999999945,
+          "cost_usd": 4677.9909,
+          "net_usd": 11772.009099999945,
+          "mean_net_usd_per_eligible_day": 117.72009099999944,
+          "max_drawdown_usd": 8032.236400000012,
+          "win_rate_active": 0.5384615384615384,
+          "no_trade_days": 9,
+          "winning_trades": 49,
+          "losing_trades": 42,
+          "flat_trades": 0,
+          "profit_factor": 1.2404668633170135,
+          "mean_net_per_trade_usd": 129.36273736263672,
+          "mean_win_usd": 1239.3227959183664,
+          "mean_loss_usd": -1165.5906642857142,
+          "stdev_daily_net_usd": 1450.2853156829146,
+          "long_net_usd": 3261.6773999999295,
+          "short_net_usd": 8510.331700000015,
+          "best_day": {
+            "decision_date": "2023-10-04",
+            "net_usd": 5142.698800000003
+          },
+          "worst_day": {
+            "decision_date": "2023-11-16",
+            "net_usd": -3749.3349999999887
+          },
+          "net_ex_best_day_usd": 6629.310299999942,
+          "half_net_usd": [
+            12701.04379999998,
+            -929.0347000000378
+          ],
+          "monthly_net_usd": {
+            "2023-10": 7828.8904000000075,
+            "2023-11": -2471.3712,
+            "2023-12": 6060.414299999976,
+            "2024-01": -4611.499500000021,
+            "2024-02": 6662.914000000002,
+            "2024-03": 1214.1345999999917,
+            "2024-04": -2911.4735000000096
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 30,
+                "0": 4,
+                "1": 13
+              },
+              "1": {
+                "-1": 28,
+                "0": 5,
+                "1": 20
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.5,
+            "abstention_rate_nonflat_actual": 0.09,
+            "up": {
+              "support": 53,
+              "precision": 0.6060606060606061,
+              "recall": 0.37735849056603776,
+              "f1": 0.46511627906976744
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.5172413793103449,
+              "recall": 0.6382978723404256,
+              "f1": 0.5714285714285714
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.2517267982126212,
+          "mse": 2.5312956100451776,
+          "rmse": 1.5910045914594897,
+          "mean_error": -0.02609036726178604,
+          "mape_percent": 1.6032143928452183,
+          "macro_f1": 0.5482714468629961,
+          "balanced_accuracy": 0.5555555555555556,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 43,
+                "0": 0,
+                "1": 20
+              },
+              "1": {
+                "-1": 36,
+                "0": 0,
+                "1": 27
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5555555555555556,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.574468085106383,
+              "recall": 0.42857142857142855,
+              "f1": 0.4909090909090909
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.5443037974683544,
+              "recall": 0.6825396825396826,
+              "f1": 0.6056338028169014
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": 12067.358699999959,
+        "removed_signed_overnight_gross_usd": 1260.000000000019,
+        "difference_in_net_usd": -1263.75540000002
+      },
+      "news_metadata": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 118,
+            "long_count": 42,
+            "short_count": 76,
+            "gross_usd": 13249.999999999958,
+            "cost_usd": 0.0,
+            "net_usd": 13249.999999999958,
+            "mean_net_usd_per_eligible_day": 103.51562499999967,
+            "max_drawdown_usd": 21449.99999999999,
+            "win_rate_active": 0.5338983050847458,
+            "no_trade_days": 10,
+            "winning_trades": 63,
+            "losing_trades": 55,
+            "flat_trades": 0,
+            "profit_factor": 1.1961219656601532,
+            "mean_net_per_trade_usd": 112.28813559321999,
+            "mean_win_usd": 1282.698412698413,
+            "mean_loss_usd": -1228.363636363637,
+            "stdev_daily_net_usd": 1498.3684511834765,
+            "long_net_usd": 119.99999999991928,
+            "short_net_usd": 13130.000000000038,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5200.000000000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3699.9999999999886
+            },
+            "net_ex_best_day_usd": 8049.999999999955,
+            "half_net_usd": [
+              5720.000000000001,
+              7529.999999999958
+            ],
+            "monthly_net_usd": {
+              "2023-10": 5560.000000000003,
+              "2023-11": -13389.999999999973,
+              "2023-12": 10019.999999999967,
+              "2024-01": 1929.9999999999782,
+              "2024-02": 5330.000000000026,
+              "2024-03": 3099.999999999966,
+              "2024-04": 699.9999999999887
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 6,
+                  "1": 17
+                },
+                "1": {
+                  "-1": 38,
+                  "0": 4,
+                  "1": 25
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.4921875,
+              "abstention_rate_nonflat_actual": 0.078125,
+              "up": {
+                "support": 67,
+                "precision": 0.5952380952380952,
+                "recall": 0.373134328358209,
+                "f1": 0.45871559633027525
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5,
+                "recall": 0.6229508196721312,
+                "f1": 0.5547445255474452
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 118,
+            "long_count": 42,
+            "short_count": 76,
+            "gross_usd": 13249.999999999958,
+            "cost_usd": 6079.7253,
+            "net_usd": 7170.274699999957,
+            "mean_net_usd_per_eligible_day": 56.017771093749666,
+            "max_drawdown_usd": 22588.85309999999,
+            "win_rate_active": 0.5338983050847458,
+            "no_trade_days": 10,
+            "winning_trades": 63,
+            "losing_trades": 55,
+            "flat_trades": 0,
+            "profit_factor": 1.1018301494324754,
+            "mean_net_per_trade_usd": 60.76503983050809,
+            "mean_win_usd": 1231.4974460317458,
+            "mean_loss_usd": -1280.255716363637,
+            "stdev_daily_net_usd": 1498.1532162631827,
+            "long_net_usd": -2039.018400000081,
+            "short_net_usd": 9209.293100000039,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5142.698800000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3749.3349999999887
+            },
+            "net_ex_best_day_usd": 2027.5758999999543,
+            "half_net_usd": [
+              2460.721999999998,
+              4709.552699999957
+            ],
+            "monthly_net_usd": {
+              "2023-10": 4373.300200000002,
+              "2023-11": -14414.580699999973,
+              "2023-12": 9066.148199999969,
+              "2024-01": 1051.602699999978,
+              "2024-02": 4368.066500000026,
+              "2024-03": 2250.817599999966,
+              "2024-04": 474.92019999998877
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 6,
+                  "1": 17
+                },
+                "1": {
+                  "-1": 38,
+                  "0": 4,
+                  "1": 25
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.4921875,
+              "abstention_rate_nonflat_actual": 0.078125,
+              "up": {
+                "support": 67,
+                "precision": 0.5952380952380952,
+                "recall": 0.373134328358209,
+                "f1": 0.45871559633027525
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5,
+                "recall": 0.6229508196721312,
+                "f1": 0.5547445255474452
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 118,
+            "long_count": 42,
+            "short_count": 76,
+            "gross_usd": 13249.999999999958,
+            "cost_usd": 12159.4506,
+            "net_usd": 1090.5493999999574,
+            "mean_net_usd_per_eligible_day": 8.519917187499667,
+            "max_drawdown_usd": 23727.706199999993,
+            "win_rate_active": 0.5169491525423728,
+            "no_trade_days": 10,
+            "winning_trades": 61,
+            "losing_trades": 57,
+            "flat_trades": 0,
+            "profit_factor": 1.0148733233491318,
+            "mean_net_per_trade_usd": 9.241944067796233,
+            "mean_win_usd": 1219.8862196721311,
+            "mean_loss_usd": -1286.3598245614046,
+            "stdev_daily_net_usd": 1498.073370909499,
+            "long_net_usd": -4198.036800000081,
+            "short_net_usd": 5288.586200000038,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5085.397600000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3798.6699999999887
+            },
+            "net_ex_best_day_usd": -3994.848200000046,
+            "half_net_usd": [
+              -798.5560000000023,
+              1889.1053999999567
+            ],
+            "monthly_net_usd": {
+              "2023-10": 3186.600400000003,
+              "2023-11": -15439.161399999974,
+              "2023-12": 8112.296399999968,
+              "2024-01": 173.20539999997817,
+              "2024-02": 3406.133000000026,
+              "2024-03": 1401.6351999999658,
+              "2024-04": 249.84039999998885
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 38,
+                  "0": 6,
+                  "1": 17
+                },
+                "1": {
+                  "-1": 38,
+                  "0": 4,
+                  "1": 25
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.4921875,
+              "abstention_rate_nonflat_actual": 0.078125,
+              "up": {
+                "support": 67,
+                "precision": 0.5952380952380952,
+                "recall": 0.373134328358209,
+                "f1": 0.45871559633027525
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.5,
+                "recall": 0.6229508196721312,
+                "f1": 0.5547445255474452
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 94,
+          "long_count": 35,
+          "short_count": 59,
+          "gross_usd": 22469.99999999997,
+          "cost_usd": 4839.2883,
+          "net_usd": 17630.71169999997,
+          "mean_net_usd_per_eligible_day": 176.30711699999972,
+          "max_drawdown_usd": 18136.817199999987,
+          "win_rate_active": 0.574468085106383,
+          "no_trade_days": 6,
+          "winning_trades": 54,
+          "losing_trades": 40,
+          "flat_trades": 0,
+          "profit_factor": 1.350866340693882,
+          "mean_net_per_trade_usd": 187.56076276595712,
+          "mean_win_usd": 1257.033225925925,
+          "mean_loss_usd": -1256.2270624999996,
+          "stdev_daily_net_usd": 1506.1199372342032,
+          "long_net_usd": 4141.381199999926,
+          "short_net_usd": 13489.330500000044,
+          "best_day": {
+            "decision_date": "2023-10-04",
+            "net_usd": 5142.698800000003
+          },
+          "worst_day": {
+            "decision_date": "2023-11-16",
+            "net_usd": -3749.3349999999887
+          },
+          "net_ex_best_day_usd": 12488.012899999969,
+          "half_net_usd": [
+            6696.463,
+            10934.248699999971
+          ],
+          "monthly_net_usd": {
+            "2023-10": 3459.686800000002,
+            "2023-11": -8206.74839999997,
+            "2023-12": 10160.414299999971,
+            "2024-01": 758.1143999999832,
+            "2024-02": 7841.11710000001,
+            "2024-03": 3143.207299999984,
+            "2024-04": 474.92019999998877
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 31,
+                "0": 4,
+                "1": 12
+              },
+              "1": {
+                "-1": 28,
+                "0": 2,
+                "1": 23
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.54,
+            "abstention_rate_nonflat_actual": 0.06,
+            "up": {
+              "support": 53,
+              "precision": 0.6571428571428571,
+              "recall": 0.4339622641509434,
+              "f1": 0.5227272727272727
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.5254237288135594,
+              "recall": 0.6595744680851063,
+              "f1": 0.5849056603773585
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.2460211534635168,
+          "mse": 2.522061019734924,
+          "rmse": 1.5880998141599676,
+          "mean_error": -0.043369327003601965,
+          "mape_percent": 1.5945943788942034,
+          "macro_f1": 0.5553987297106564,
+          "balanced_accuracy": 0.5634920634920635,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 44,
+                "0": 0,
+                "1": 19
+              },
+              "1": {
+                "-1": 36,
+                "0": 0,
+                "1": 27
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5634920634920635,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.5869565217391305,
+              "recall": 0.42857142857142855,
+              "f1": 0.4954128440366973
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.55,
+              "recall": 0.6984126984126984,
+              "f1": 0.6153846153846154
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": 12183.333799999977,
+        "removed_signed_overnight_gross_usd": 5010.000000000019,
+        "difference_in_net_usd": -5013.0591000000195
+      },
+      "finbert": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 122,
+            "long_count": 39,
+            "short_count": 83,
+            "gross_usd": 10909.999999999955,
+            "cost_usd": 0.0,
+            "net_usd": 10909.999999999955,
+            "mean_net_usd_per_eligible_day": 85.23437499999964,
+            "max_drawdown_usd": 20499.99999999997,
+            "win_rate_active": 0.5245901639344263,
+            "no_trade_days": 6,
+            "winning_trades": 64,
+            "losing_trades": 58,
+            "flat_trades": 0,
+            "profit_factor": 1.158161786024934,
+            "mean_net_per_trade_usd": 89.42622950819636,
+            "mean_win_usd": 1248.2812499999995,
+            "mean_loss_usd": -1189.3103448275865,
+            "stdev_daily_net_usd": 1501.4255508660124,
+            "long_net_usd": -790.0000000000773,
+            "short_net_usd": 11700.000000000031,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5200.000000000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3699.9999999999886
+            },
+            "net_ex_best_day_usd": 5709.999999999952,
+            "half_net_usd": [
+              6670.000000000017,
+              4239.999999999937
+            ],
+            "monthly_net_usd": {
+              "2023-10": 5560.000000000003,
+              "2023-11": -12439.999999999955,
+              "2023-12": 10019.999999999967,
+              "2024-01": 2929.999999999978,
+              "2024-02": 3940.000000000026,
+              "2024-03": 1279.9999999999584,
+              "2024-04": -380.0000000000239
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 41,
+                  "0": 4,
+                  "1": 16
+                },
+                "1": {
+                  "-1": 42,
+                  "0": 2,
+                  "1": 23
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5,
+              "abstention_rate_nonflat_actual": 0.046875,
+              "up": {
+                "support": 67,
+                "precision": 0.5897435897435898,
+                "recall": 0.34328358208955223,
+                "f1": 0.4339622641509434
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.4939759036144578,
+                "recall": 0.6721311475409836,
+                "f1": 0.5694444444444444
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 122,
+            "long_count": 39,
+            "short_count": 83,
+            "gross_usd": 10909.999999999955,
+            "cost_usd": 6276.0752999999995,
+            "net_usd": 4633.924699999954,
+            "mean_net_usd_per_eligible_day": 36.20253671874964,
+            "max_drawdown_usd": 21635.37819999997,
+            "win_rate_active": 0.5163934426229508,
+            "no_trade_days": 6,
+            "winning_trades": 63,
+            "losing_trades": 59,
+            "flat_trades": 0,
+            "profit_factor": 1.0643505783043947,
+            "mean_net_per_trade_usd": 37.9829893442619,
+            "mean_win_usd": 1216.5799904761905,
+            "mean_loss_usd": -1220.5188932203396,
+            "stdev_daily_net_usd": 1501.3635270189664,
+            "long_net_usd": -2788.6351000000777,
+            "short_net_usd": 7422.559800000032,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5142.698800000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3749.3349999999887
+            },
+            "net_ex_best_day_usd": -508.77410000004875,
+            "half_net_usd": [
+              3414.1969000000154,
+              1219.7277999999374
+            ],
+            "monthly_net_usd": {
+              "2023-10": 4373.300200000002,
+              "2023-11": -13461.105799999956,
+              "2023-12": 9066.148199999969,
+              "2024-01": 1954.8532999999782,
+              "2024-02": 2980.980400000026,
+              "2024-03": 325.3891999999588,
+              "2024-04": -605.6408000000239
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 41,
+                  "0": 4,
+                  "1": 16
+                },
+                "1": {
+                  "-1": 42,
+                  "0": 2,
+                  "1": 23
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5,
+              "abstention_rate_nonflat_actual": 0.046875,
+              "up": {
+                "support": 67,
+                "precision": 0.5897435897435898,
+                "recall": 0.34328358208955223,
+                "f1": 0.4339622641509434
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.4939759036144578,
+                "recall": 0.6721311475409836,
+                "f1": 0.5694444444444444
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 122,
+            "long_count": 39,
+            "short_count": 83,
+            "gross_usd": 10909.999999999955,
+            "cost_usd": 12552.150599999999,
+            "net_usd": -1642.1506000000459,
+            "mean_net_usd_per_eligible_day": -12.829301562500358,
+            "max_drawdown_usd": 22770.756399999977,
+            "win_rate_active": 0.5,
+            "no_trade_days": 6,
+            "winning_trades": 61,
+            "losing_trades": 61,
+            "flat_trades": 0,
+            "profit_factor": 0.9781412678461473,
+            "mean_net_per_trade_usd": -13.460250819672506,
+            "mean_win_usd": 1204.6468852459018,
+            "mean_loss_usd": -1231.5673868852468,
+            "stdev_daily_net_usd": 1501.3878559904294,
+            "long_net_usd": -4787.270200000077,
+            "short_net_usd": 3145.1196000000314,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5085.397600000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3798.6699999999887
+            },
+            "net_ex_best_day_usd": -6727.548200000048,
+            "half_net_usd": [
+              158.3938000000162,
+              -1800.5444000000634
+            ],
+            "monthly_net_usd": {
+              "2023-10": 3186.600400000003,
+              "2023-11": -14482.211599999955,
+              "2023-12": 8112.296399999968,
+              "2024-01": 979.7065999999782,
+              "2024-02": 2021.9608000000258,
+              "2024-03": -629.2216000000417,
+              "2024-04": -831.2816000000238
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 41,
+                  "0": 4,
+                  "1": 16
+                },
+                "1": {
+                  "-1": 42,
+                  "0": 2,
+                  "1": 23
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.5,
+              "abstention_rate_nonflat_actual": 0.046875,
+              "up": {
+                "support": 67,
+                "precision": 0.5897435897435898,
+                "recall": 0.34328358208955223,
+                "f1": 0.4339622641509434
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.4939759036144578,
+                "recall": 0.6721311475409836,
+                "f1": 0.5694444444444444
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 95,
+          "long_count": 32,
+          "short_count": 63,
+          "gross_usd": 19679.999999999964,
+          "cost_usd": 4885.617,
+          "net_usd": 14794.382999999963,
+          "mean_net_usd_per_eligible_day": 147.94382999999962,
+          "max_drawdown_usd": 17043.38359999998,
+          "win_rate_active": 0.5578947368421052,
+          "no_trade_days": 5,
+          "winning_trades": 53,
+          "losing_trades": 42,
+          "flat_trades": 0,
+          "profit_factor": 1.2871341837512444,
+          "mean_net_per_trade_usd": 155.7303473684207,
+          "mean_win_usd": 1251.2955886792442,
+          "mean_loss_usd": -1226.7686476190472,
+          "stdev_daily_net_usd": 1511.0418506738101,
+          "long_net_usd": 3391.7644999999297,
+          "short_net_usd": 11402.618500000035,
+          "best_day": {
+            "decision_date": "2023-10-04",
+            "net_usd": 5142.698800000003
+          },
+          "worst_day": {
+            "decision_date": "2023-11-16",
+            "net_usd": -3749.3349999999887
+          },
+          "net_ex_best_day_usd": 9651.68419999996,
+          "half_net_usd": [
+            7789.8966000000055,
+            7004.486399999956
+          ],
+          "monthly_net_usd": {
+            "2023-10": 3459.686800000002,
+            "2023-11": -7113.314799999964,
+            "2023-12": 10160.414299999971,
+            "2024-01": 1040.0366999999815,
+            "2024-02": 6454.03100000001,
+            "2024-03": 1399.1697999999865,
+            "2024-04": -605.6408000000239
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 33,
+                "0": 3,
+                "1": 11
+              },
+              "1": {
+                "-1": 30,
+                "0": 2,
+                "1": 21
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.54,
+            "abstention_rate_nonflat_actual": 0.05,
+            "up": {
+              "support": 53,
+              "precision": 0.65625,
+              "recall": 0.39622641509433965,
+              "f1": 0.49411764705882355
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.5238095238095238,
+              "recall": 0.7021276595744681,
+              "f1": 0.6
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.2530549037735912,
+          "mse": 2.5402936971557217,
+          "rmse": 1.5938298833801936,
+          "mean_error": -0.07139869578648361,
+          "mape_percent": 1.60379609399637,
+          "macro_f1": 0.5320258030885515,
+          "balanced_accuracy": 0.5476190476190476,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 46,
+                "0": 0,
+                "1": 17
+              },
+              "1": {
+                "-1": 40,
+                "0": 0,
+                "1": 23
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5476190476190477,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.575,
+              "recall": 0.36507936507936506,
+              "f1": 0.44660194174757284
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.5348837209302325,
+              "recall": 0.7301587301587301,
+              "f1": 0.6174496644295302
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": 7367.1421999999575,
+        "removed_signed_overnight_gross_usd": 2730.0000000000036,
+        "difference_in_net_usd": -2733.2175000000034
+      },
+      "crudebert": {
+        "trading": {
+          "0.0": {
+            "eligible_days": 128,
+            "trade_count": 112,
+            "long_count": 37,
+            "short_count": 75,
+            "gross_usd": 27049.999999999967,
+            "cost_usd": 0.0,
+            "net_usd": 27049.999999999967,
+            "mean_net_usd_per_eligible_day": 211.32812499999974,
+            "max_drawdown_usd": 13399.999999999978,
+            "win_rate_active": 0.5892857142857143,
+            "no_trade_days": 16,
+            "winning_trades": 66,
+            "losing_trades": 46,
+            "flat_trades": 0,
+            "profit_factor": 1.4753118959761022,
+            "mean_net_per_trade_usd": 241.51785714285688,
+            "mean_win_usd": 1272.121212121212,
+            "mean_loss_usd": -1237.1739130434785,
+            "stdev_daily_net_usd": 1458.9432974003923,
+            "long_net_usd": 5309.999999999931,
+            "short_net_usd": 21740.000000000036,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5200.000000000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3699.9999999999886
+            },
+            "net_ex_best_day_usd": 21849.999999999964,
+            "half_net_usd": [
+              19890.0,
+              7159.999999999969
+            ],
+            "monthly_net_usd": {
+              "2023-10": 13070.000000000007,
+              "2023-11": -6859.999999999971,
+              "2023-12": 11479.999999999962,
+              "2024-01": 2769.999999999982,
+              "2024-02": 5330.000000000026,
+              "2024-03": 529.9999999999869,
+              "2024-04": 729.9999999999757
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 42,
+                  "0": 6,
+                  "1": 13
+                },
+                "1": {
+                  "-1": 33,
+                  "0": 10,
+                  "1": 24
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.515625,
+              "abstention_rate_nonflat_actual": 0.125,
+              "up": {
+                "support": 67,
+                "precision": 0.6486486486486487,
+                "recall": 0.3582089552238806,
+                "f1": 0.46153846153846156
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.56,
+                "recall": 0.6885245901639344,
+                "f1": 0.6176470588235294
+              }
+            }
+          },
+          "3.3": {
+            "eligible_days": 128,
+            "trade_count": 112,
+            "long_count": 37,
+            "short_count": 75,
+            "gross_usd": 27049.999999999967,
+            "cost_usd": 5784.3027,
+            "net_usd": 21265.697299999967,
+            "mean_net_usd_per_eligible_day": 166.13826015624974,
+            "max_drawdown_usd": 14159.277199999975,
+            "win_rate_active": 0.5803571428571429,
+            "no_trade_days": 16,
+            "winning_trades": 65,
+            "losing_trades": 47,
+            "flat_trades": 0,
+            "profit_factor": 1.3584520234163078,
+            "mean_net_per_trade_usd": 189.8722973214283,
+            "mean_win_usd": 1239.879672307692,
+            "mean_loss_usd": -1262.2655617021283,
+            "stdev_daily_net_usd": 1457.9447440873364,
+            "long_net_usd": 3419.868899999931,
+            "short_net_usd": 17845.82840000004,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5142.698800000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3749.3349999999887
+            },
+            "net_ex_best_day_usd": 16122.998499999965,
+            "half_net_usd": [
+              16936.7013,
+              4328.995999999968
+            ],
+            "monthly_net_usd": {
+              "2023-10": 11995.998500000007,
+              "2023-11": -7831.137199999971,
+              "2023-12": 10619.095999999961,
+              "2024-01": 1986.5502999999817,
+              "2024-02": 4368.066500000026,
+              "2024-03": -321.4033000000128,
+              "2024-04": 448.5264999999757
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 42,
+                  "0": 6,
+                  "1": 13
+                },
+                "1": {
+                  "-1": 33,
+                  "0": 10,
+                  "1": 24
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.515625,
+              "abstention_rate_nonflat_actual": 0.125,
+              "up": {
+                "support": 67,
+                "precision": 0.6486486486486487,
+                "recall": 0.3582089552238806,
+                "f1": 0.46153846153846156
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.56,
+                "recall": 0.6885245901639344,
+                "f1": 0.6176470588235294
+              }
+            }
+          },
+          "6.6": {
+            "eligible_days": 128,
+            "trade_count": 112,
+            "long_count": 37,
+            "short_count": 75,
+            "gross_usd": 27049.999999999967,
+            "cost_usd": 11568.6054,
+            "net_usd": 15481.394599999969,
+            "mean_net_usd_per_eligible_day": 120.94839531249976,
+            "max_drawdown_usd": 14918.554399999979,
+            "win_rate_active": 0.5625,
+            "no_trade_days": 16,
+            "winning_trades": 63,
+            "losing_trades": 49,
+            "flat_trades": 0,
+            "profit_factor": 1.2503972125990073,
+            "mean_net_per_trade_usd": 138.22673749999973,
+            "mean_win_usd": 1227.1228349206351,
+            "mean_loss_usd": -1261.7825306122459,
+            "stdev_daily_net_usd": 1457.15363726116,
+            "long_net_usd": 1529.7377999999308,
+            "short_net_usd": 13951.656800000039,
+            "best_day": {
+              "decision_date": "2023-10-04",
+              "net_usd": 5085.397600000003
+            },
+            "worst_day": {
+              "decision_date": "2023-11-16",
+              "net_usd": -3798.6699999999887
+            },
+            "net_ex_best_day_usd": 10395.996999999967,
+            "half_net_usd": [
+              13983.402600000001,
+              1497.9919999999684
+            ],
+            "monthly_net_usd": {
+              "2023-10": 10921.997000000008,
+              "2023-11": -8802.274399999971,
+              "2023-12": 9758.19199999996,
+              "2024-01": 1203.1005999999816,
+              "2024-02": 3406.133000000026,
+              "2024-03": -1172.806600000013,
+              "2024-04": 167.05299999997578
+            },
+            "direction_after_threshold": {
+              "confusion": {
+                "-1": {
+                  "-1": 42,
+                  "0": 6,
+                  "1": 13
+                },
+                "1": {
+                  "-1": 33,
+                  "0": 10,
+                  "1": 24
+                }
+              },
+              "flat_actual": 0,
+              "accuracy_nonflat_actual": 0.515625,
+              "abstention_rate_nonflat_actual": 0.125,
+              "up": {
+                "support": 67,
+                "precision": 0.6486486486486487,
+                "recall": 0.3582089552238806,
+                "f1": 0.46153846153846156
+              },
+              "down": {
+                "support": 61,
+                "precision": 0.56,
+                "recall": 0.6885245901639344,
+                "f1": 0.6176470588235294
+              }
+            }
+          }
+        },
+        "complete_news_trading": {
+          "eligible_days": 100,
+          "trade_count": 89,
+          "long_count": 31,
+          "short_count": 58,
+          "gross_usd": 33509.99999999998,
+          "cost_usd": 4597.6755,
+          "net_usd": 28912.324499999977,
+          "mean_net_usd_per_eligible_day": 289.12324499999977,
+          "max_drawdown_usd": 8314.888399999978,
+          "win_rate_active": 0.6179775280898876,
+          "no_trade_days": 11,
+          "winning_trades": 55,
+          "losing_trades": 34,
+          "flat_trades": 0,
+          "profit_factor": 1.6991424719182413,
+          "mean_net_per_trade_usd": 324.8575786516851,
+          "mean_win_usd": 1277.5691909090901,
+          "mean_loss_usd": -1216.2935588235287,
+          "stdev_daily_net_usd": 1457.991168241539,
+          "long_net_usd": 9236.824999999935,
+          "short_net_usd": 19675.49950000004,
+          "best_day": {
+            "decision_date": "2023-10-04",
+            "net_usd": 5142.698800000003
+          },
+          "worst_day": {
+            "decision_date": "2023-11-16",
+            "net_usd": -3749.3349999999887
+          },
+          "net_ex_best_day_usd": 23769.625699999975,
+          "half_net_usd": [
+            20808.998799999998,
+            8103.325699999975
+          ],
+          "monthly_net_usd": {
+            "2023-10": 11082.385100000007,
+            "2023-11": -1986.748399999971,
+            "2023-12": 11713.362099999964,
+            "2024-01": -757.3043000000162,
+            "2024-02": 7841.11710000001,
+            "2024-03": 570.9864000000052,
+            "2024-04": 448.5264999999757
+          },
+          "direction_after_threshold": {
+            "confusion": {
+              "-1": {
+                "-1": 34,
+                "0": 4,
+                "1": 9
+              },
+              "1": {
+                "-1": 24,
+                "0": 7,
+                "1": 22
+              }
+            },
+            "flat_actual": 0,
+            "accuracy_nonflat_actual": 0.56,
+            "abstention_rate_nonflat_actual": 0.11,
+            "up": {
+              "support": 53,
+              "precision": 0.7096774193548387,
+              "recall": 0.41509433962264153,
+              "f1": 0.5238095238095238
+            },
+            "down": {
+              "support": 47,
+              "precision": 0.5862068965517241,
+              "recall": 0.723404255319149,
+              "f1": 0.6476190476190476
+            }
+          }
+        },
+        "unchanged_close_to_close_forecast": {
+          "n": 128,
+          "mae": 1.2442902108142153,
+          "mse": 2.523344305364765,
+          "rmse": 1.5885037945704645,
+          "mean_error": -0.041236429796554175,
+          "mape_percent": 1.5926925449304155,
+          "macro_f1": 0.5787037037037037,
+          "balanced_accuracy": 0.5873015873015872,
+          "direction": {
+            "confusion": {
+              "-1": {
+                "-1": 46,
+                "0": 0,
+                "1": 17
+              },
+              "1": {
+                "-1": 35,
+                "0": 0,
+                "1": 28
+              }
+            },
+            "flat_actual": 2,
+            "accuracy_nonflat_actual": 0.5873015873015873,
+            "abstention_rate_nonflat_actual": 0.0,
+            "up": {
+              "support": 63,
+              "precision": 0.6222222222222222,
+              "recall": 0.4444444444444444,
+              "f1": 0.5185185185185185
+            },
+            "down": {
+              "support": 63,
+              "precision": 0.5679012345679012,
+              "recall": 0.7301587301587301,
+              "f1": 0.6388888888888888
+            }
+          }
+        },
+        "previous_close_to_close_net_usd": 23798.637599999984,
+        "removed_signed_overnight_gross_usd": 2530.0000000000155,
+        "difference_in_net_usd": -2532.9403000000166
+      }
+    }
+  },
+  "benchmarks": {
+    "0.0": {
+      "flat": {
+        "eligible_days": 128,
+        "trade_count": 0,
+        "long_count": 0,
+        "short_count": 0,
+        "gross_usd": 0.0,
+        "cost_usd": 0.0,
+        "net_usd": 0.0,
+        "mean_net_usd_per_eligible_day": 0.0,
+        "max_drawdown_usd": 0.0,
+        "win_rate_active": null,
+        "no_trade_days": 128,
+        "winning_trades": 0,
+        "losing_trades": 0,
+        "flat_trades": 0,
+        "profit_factor": null,
+        "mean_net_per_trade_usd": null,
+        "mean_win_usd": null,
+        "mean_loss_usd": null,
+        "stdev_daily_net_usd": 0.0,
+        "long_net_usd": 0,
+        "short_net_usd": 0,
+        "best_day": null,
+        "worst_day": null,
+        "net_ex_best_day_usd": 0.0,
+        "half_net_usd": [
+          0.0,
+          0.0
+        ],
+        "monthly_net_usd": {
+          "2023-10": 0.0,
+          "2023-11": 0.0,
+          "2023-12": 0.0,
+          "2024-01": 0.0,
+          "2024-02": 0.0,
+          "2024-03": 0.0,
+          "2024-04": 0.0
+        },
+        "direction_after_threshold": {
+          "confusion": {
+            "-1": {
+              "-1": 0,
+              "0": 61,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 67,
+              "1": 0
+            }
+          },
+          "flat_actual": 0,
+          "accuracy_nonflat_actual": 0.0,
+          "abstention_rate_nonflat_actual": 1.0,
+          "up": {
+            "support": 67,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "down": {
+            "support": 61,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "daily_long": {
+        "eligible_days": 128,
+        "trade_count": 128,
+        "long_count": 128,
+        "short_count": 0,
+        "gross_usd": -12660.000000000096,
+        "cost_usd": 0.0,
+        "net_usd": -12660.000000000096,
+        "mean_net_usd_per_eligible_day": -98.90625000000075,
+        "max_drawdown_usd": 27960.000000000116,
+        "win_rate_active": 0.5234375,
+        "no_trade_days": 0,
+        "winning_trades": 67,
+        "losing_trades": 61,
+        "flat_trades": 0,
+        "profit_factor": 0.8471014492753611,
+        "mean_net_per_trade_usd": -98.90625000000077,
+        "mean_win_usd": 1046.8656716417902,
+        "mean_loss_usd": -1357.3770491803286,
+        "stdev_daily_net_usd": 1509.619149121295,
+        "long_net_usd": -12660.000000000096,
+        "short_net_usd": 0,
+        "best_day": {
+          "decision_date": "2023-10-13",
+          "net_usd": 4179.999999999993
+        },
+        "worst_day": {
+          "decision_date": "2023-10-04",
+          "net_usd": -5200.000000000003
+        },
+        "net_ex_best_day_usd": -16840.000000000087,
+        "half_net_usd": [
+          -24170.000000000116,
+          11510.000000000018
+        ],
+        "monthly_net_usd": {
+          "2023-10": -13160.000000000055,
+          "2023-11": -6360.000000000042,
+          "2023-12": -5520.000000000025,
+          "2024-01": 2139.9999999999864,
+          "2024-02": 3379.9999999999955,
+          "2024-03": 4230.000000000033,
+          "2024-04": 2630.00000000001
+        },
+        "direction_after_threshold": {
+          "confusion": {
+            "-1": {
+              "-1": 0,
+              "0": 0,
+              "1": 61
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 67
+            }
+          },
+          "flat_actual": 0,
+          "accuracy_nonflat_actual": 0.5234375,
+          "abstention_rate_nonflat_actual": 0.0,
+          "up": {
+            "support": 67,
+            "precision": 0.5234375,
+            "recall": 1.0,
+            "f1": 0.6871794871794872
+          },
+          "down": {
+            "support": 61,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "daily_short": {
+        "eligible_days": 128,
+        "trade_count": 128,
+        "long_count": 0,
+        "short_count": 128,
+        "gross_usd": 12660.000000000096,
+        "cost_usd": 0.0,
+        "net_usd": 12660.000000000096,
+        "mean_net_usd_per_eligible_day": 98.90625000000075,
+        "max_drawdown_usd": 14740.000000000042,
+        "win_rate_active": 0.4765625,
+        "no_trade_days": 0,
+        "winning_trades": 61,
+        "losing_trades": 67,
+        "flat_trades": 0,
+        "profit_factor": 1.1804961505560323,
+        "mean_net_per_trade_usd": 98.90625000000077,
+        "mean_win_usd": 1357.3770491803286,
+        "mean_loss_usd": -1046.8656716417902,
+        "stdev_daily_net_usd": 1509.619149121295,
+        "long_net_usd": 0,
+        "short_net_usd": 12660.000000000096,
+        "best_day": {
+          "decision_date": "2023-10-04",
+          "net_usd": 5200.000000000003
+        },
+        "worst_day": {
+          "decision_date": "2023-10-13",
+          "net_usd": -4179.999999999993
+        },
+        "net_ex_best_day_usd": 7460.000000000094,
+        "half_net_usd": [
+          24170.000000000116,
+          -11510.000000000018
+        ],
+        "monthly_net_usd": {
+          "2023-10": 13160.000000000055,
+          "2023-11": 6360.000000000042,
+          "2023-12": 5520.000000000025,
+          "2024-01": -2139.9999999999864,
+          "2024-02": -3379.9999999999955,
+          "2024-03": -4230.000000000033,
+          "2024-04": -2630.00000000001
+        },
+        "direction_after_threshold": {
+          "confusion": {
+            "-1": {
+              "-1": 61,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 67,
+              "0": 0,
+              "1": 0
+            }
+          },
+          "flat_actual": 0,
+          "accuracy_nonflat_actual": 0.4765625,
+          "abstention_rate_nonflat_actual": 0.0,
+          "up": {
+            "support": 67,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "down": {
+            "support": 61,
+            "precision": 0.4765625,
+            "recall": 1.0,
+            "f1": 0.6455026455026455
+          }
+        }
+      }
+    },
+    "3.3": {
+      "flat": {
+        "eligible_days": 128,
+        "trade_count": 0,
+        "long_count": 0,
+        "short_count": 0,
+        "gross_usd": 0.0,
+        "cost_usd": 0.0,
+        "net_usd": 0.0,
+        "mean_net_usd_per_eligible_day": 0.0,
+        "max_drawdown_usd": 0.0,
+        "win_rate_active": null,
+        "no_trade_days": 128,
+        "winning_trades": 0,
+        "losing_trades": 0,
+        "flat_trades": 0,
+        "profit_factor": null,
+        "mean_net_per_trade_usd": null,
+        "mean_win_usd": null,
+        "mean_loss_usd": null,
+        "stdev_daily_net_usd": 0.0,
+        "long_net_usd": 0,
+        "short_net_usd": 0,
+        "best_day": null,
+        "worst_day": null,
+        "net_ex_best_day_usd": 0.0,
+        "half_net_usd": [
+          0.0,
+          0.0
+        ],
+        "monthly_net_usd": {
+          "2023-10": 0.0,
+          "2023-11": 0.0,
+          "2023-12": 0.0,
+          "2024-01": 0.0,
+          "2024-02": 0.0,
+          "2024-03": 0.0,
+          "2024-04": 0.0
+        },
+        "direction_after_threshold": {
+          "confusion": {
+            "-1": {
+              "-1": 0,
+              "0": 61,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 67,
+              "1": 0
+            }
+          },
+          "flat_actual": 0,
+          "accuracy_nonflat_actual": 0.0,
+          "abstention_rate_nonflat_actual": 1.0,
+          "up": {
+            "support": 67,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "down": {
+            "support": 61,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "daily_long": {
+        "eligible_days": 128,
+        "trade_count": 128,
+        "long_count": 128,
+        "short_count": 0,
+        "gross_usd": -12660.000000000096,
+        "cost_usd": 6589.6578,
+        "net_usd": -19249.657800000095,
+        "mean_net_usd_per_eligible_day": -150.38795156250075,
+        "max_drawdown_usd": 31525.08560000013,
+        "win_rate_active": 0.5078125,
+        "no_trade_days": 0,
+        "winning_trades": 65,
+        "losing_trades": 63,
+        "flat_trades": 0,
+        "profit_factor": 0.7761053471331958,
+        "mean_net_per_trade_usd": -150.38795156250075,
+        "mean_win_usd": 1026.5653723076912,
+        "mean_loss_usd": -1364.7048730158735,
+        "stdev_daily_net_usd": 1509.7867779381272,
+        "long_net_usd": -19249.657800000095,
+        "short_net_usd": 0,
+        "best_day": {
+          "decision_date": "2023-10-13",
+          "net_usd": 4123.503999999993
+        },
+        "worst_day": {
+          "decision_date": "2023-10-04",
+          "net_usd": -5257.301200000003
+        },
+        "net_ex_best_day_usd": -23373.16180000009,
+        "half_net_usd": [
+          -27479.236700000118,
+          8229.578900000019
+        ],
+        "monthly_net_usd": {
+          "2023-10": -14346.699800000055,
+          "2023-11": -7434.539400000042,
+          "2023-12": -6473.851800000024,
+          "2024-01": 1116.9933999999867,
+          "2024-02": 2369.863399999995,
+          "2024-03": 3170.0499000000327,
+          "2024-04": 2348.52650000001
+        },
+        "direction_after_threshold": {
+          "confusion": {
+            "-1": {
+              "-1": 0,
+              "0": 0,
+              "1": 61
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 67
+            }
+          },
+          "flat_actual": 0,
+          "accuracy_nonflat_actual": 0.5234375,
+          "abstention_rate_nonflat_actual": 0.0,
+          "up": {
+            "support": 67,
+            "precision": 0.5234375,
+            "recall": 1.0,
+            "f1": 0.6871794871794872
+          },
+          "down": {
+            "support": 61,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "daily_short": {
+        "eligible_days": 128,
+        "trade_count": 128,
+        "long_count": 0,
+        "short_count": 128,
+        "gross_usd": 12660.000000000096,
+        "cost_usd": 6589.6578,
+        "net_usd": 6070.3422000000955,
+        "mean_net_usd_per_eligible_day": 47.424548437500746,
+        "max_drawdown_usd": 18690.07360000004,
+        "win_rate_active": 0.46875,
+        "no_trade_days": 0,
+        "winning_trades": 60,
+        "losing_trades": 68,
+        "flat_trades": 0,
+        "profit_factor": 1.082471857708444,
+        "mean_net_per_trade_usd": 47.42454843750074,
+        "mean_win_usd": 1327.9225950000007,
+        "mean_loss_usd": -1082.4266691176467,
+        "stdev_daily_net_usd": 1509.4586675893484,
+        "long_net_usd": 0,
+        "short_net_usd": 6070.3422000000955,
+        "best_day": {
+          "decision_date": "2023-10-04",
+          "net_usd": 5142.698800000003
+        },
+        "worst_day": {
+          "decision_date": "2023-10-13",
+          "net_usd": -4236.495999999993
+        },
+        "net_ex_best_day_usd": 927.6434000000927,
+        "half_net_usd": [
+          20860.763300000115,
+          -14790.42110000002
+        ],
+        "monthly_net_usd": {
+          "2023-10": 11973.300200000054,
+          "2023-11": 5285.460600000042,
+          "2023-12": 4566.148200000024,
+          "2024-01": -3163.0065999999865,
+          "2024-02": -4390.136599999995,
+          "2024-03": -5289.950100000032,
+          "2024-04": -2911.4735000000096
+        },
+        "direction_after_threshold": {
+          "confusion": {
+            "-1": {
+              "-1": 61,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 67,
+              "0": 0,
+              "1": 0
+            }
+          },
+          "flat_actual": 0,
+          "accuracy_nonflat_actual": 0.4765625,
+          "abstention_rate_nonflat_actual": 0.0,
+          "up": {
+            "support": 67,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "down": {
+            "support": 61,
+            "precision": 0.4765625,
+            "recall": 1.0,
+            "f1": 0.6455026455026455
+          }
+        }
+      }
+    },
+    "6.6": {
+      "flat": {
+        "eligible_days": 128,
+        "trade_count": 0,
+        "long_count": 0,
+        "short_count": 0,
+        "gross_usd": 0.0,
+        "cost_usd": 0.0,
+        "net_usd": 0.0,
+        "mean_net_usd_per_eligible_day": 0.0,
+        "max_drawdown_usd": 0.0,
+        "win_rate_active": null,
+        "no_trade_days": 128,
+        "winning_trades": 0,
+        "losing_trades": 0,
+        "flat_trades": 0,
+        "profit_factor": null,
+        "mean_net_per_trade_usd": null,
+        "mean_win_usd": null,
+        "mean_loss_usd": null,
+        "stdev_daily_net_usd": 0.0,
+        "long_net_usd": 0,
+        "short_net_usd": 0,
+        "best_day": null,
+        "worst_day": null,
+        "net_ex_best_day_usd": 0.0,
+        "half_net_usd": [
+          0.0,
+          0.0
+        ],
+        "monthly_net_usd": {
+          "2023-10": 0.0,
+          "2023-11": 0.0,
+          "2023-12": 0.0,
+          "2024-01": 0.0,
+          "2024-02": 0.0,
+          "2024-03": 0.0,
+          "2024-04": 0.0
+        },
+        "direction_after_threshold": {
+          "confusion": {
+            "-1": {
+              "-1": 0,
+              "0": 61,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 67,
+              "1": 0
+            }
+          },
+          "flat_actual": 0,
+          "accuracy_nonflat_actual": 0.0,
+          "abstention_rate_nonflat_actual": 1.0,
+          "up": {
+            "support": 67,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "down": {
+            "support": 61,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "daily_long": {
+        "eligible_days": 128,
+        "trade_count": 128,
+        "long_count": 128,
+        "short_count": 0,
+        "gross_usd": -12660.000000000096,
+        "cost_usd": 13179.3156,
+        "net_usd": -25839.315600000096,
+        "mean_net_usd_per_eligible_day": -201.86965312500075,
+        "max_drawdown_usd": 35850.17120000013,
+        "win_rate_active": 0.4609375,
+        "no_trade_days": 0,
+        "winning_trades": 59,
+        "losing_trades": 69,
+        "flat_trades": 0,
+        "profit_factor": 0.7110534697214664,
+        "mean_net_per_trade_usd": -201.8696531250008,
+        "mean_win_usd": 1077.7394271186436,
+        "mean_loss_usd": -1296.0281420289862,
+        "stdev_daily_net_usd": 1509.9615516594713,
+        "long_net_usd": -25839.315600000096,
+        "short_net_usd": 0,
+        "best_day": {
+          "decision_date": "2023-10-13",
+          "net_usd": 4067.0079999999925
+        },
+        "worst_day": {
+          "decision_date": "2023-10-04",
+          "net_usd": -5314.6024000000025
+        },
+        "net_ex_best_day_usd": -29906.32360000009,
+        "half_net_usd": [
+          -30788.473400000123,
+          4949.157800000018
+        ],
+        "monthly_net_usd": {
+          "2023-10": -15533.399600000053,
+          "2023-11": -8509.078800000043,
+          "2023-12": -7427.703600000024,
+          "2024-01": 93.98679999998672,
+          "2024-02": 1359.7267999999951,
+          "2024-03": 2110.0998000000327,
+          "2024-04": 2067.05300000001
+        },
+        "direction_after_threshold": {
+          "confusion": {
+            "-1": {
+              "-1": 0,
+              "0": 0,
+              "1": 61
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 67
+            }
+          },
+          "flat_actual": 0,
+          "accuracy_nonflat_actual": 0.5234375,
+          "abstention_rate_nonflat_actual": 0.0,
+          "up": {
+            "support": 67,
+            "precision": 0.5234375,
+            "recall": 1.0,
+            "f1": 0.6871794871794872
+          },
+          "down": {
+            "support": 61,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "daily_short": {
+        "eligible_days": 128,
+        "trade_count": 128,
+        "long_count": 0,
+        "short_count": 128,
+        "gross_usd": 12660.000000000096,
+        "cost_usd": 13179.3156,
+        "net_usd": -519.3155999999037,
+        "mean_net_usd_per_eligible_day": -4.057153124999248,
+        "max_drawdown_usd": 22640.14720000003,
+        "win_rate_active": 0.4609375,
+        "no_trade_days": 0,
+        "winning_trades": 59,
+        "losing_trades": 69,
+        "flat_trades": 0,
+        "profit_factor": 0.9932650063309774,
+        "mean_net_per_trade_usd": -4.057153124999264,
+        "mean_win_usd": 1298.09746101695,
+        "mean_loss_usd": -1117.4937072463765,
+        "stdev_daily_net_usd": 1509.3053356221585,
+        "long_net_usd": 0,
+        "short_net_usd": -519.3155999999037,
+        "best_day": {
+          "decision_date": "2023-10-04",
+          "net_usd": 5085.397600000003
+        },
+        "worst_day": {
+          "decision_date": "2023-10-13",
+          "net_usd": -4292.991999999993
+        },
+        "net_ex_best_day_usd": -5604.7131999999065,
+        "half_net_usd": [
+          17551.526600000114,
+          -18070.84220000002
+        ],
+        "monthly_net_usd": {
+          "2023-10": 10786.600400000054,
+          "2023-11": 4210.921200000042,
+          "2023-12": 3612.2964000000243,
+          "2024-01": -4186.013199999987,
+          "2024-02": -5400.273199999995,
+          "2024-03": -6349.900200000033,
+          "2024-04": -3192.9470000000097
+        },
+        "direction_after_threshold": {
+          "confusion": {
+            "-1": {
+              "-1": 61,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 67,
+              "0": 0,
+              "1": 0
+            }
+          },
+          "flat_actual": 0,
+          "accuracy_nonflat_actual": 0.4765625,
+          "abstention_rate_nonflat_actual": 0.0,
+          "up": {
+            "support": 67,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "down": {
+            "support": 61,
+            "precision": 0.4765625,
+            "recall": 1.0,
+            "f1": 0.6455026455026455
+          }
+        }
+      }
+    }
+  },
+  "paired_inputs": {
+    "ridge:finbert-price_only": {
+      "n": 128,
+      "mean": -216.42406328125116,
+      "ci95": {
+        "5": [
+          -617.8179286718756,
+          184.89772371093616
+        ],
+        "10": [
+          -630.7182873828148,
+          163.28790031249827
+        ],
+        "20": [
+          -589.4559185156265,
+          165.32086441406233
+        ]
+      },
+      "p_one_sided_block10": 0.8445777111444278,
+      "holm_p": 1.0
+    },
+    "ridge:crudebert-price_only": {
+      "n": 128,
+      "mean": -118.73071093750087,
+      "ci95": {
+        "5": [
+          -522.9598718554703,
+          271.93630679687493
+        ],
+        "10": [
+          -568.3623029296882,
+          307.32097759765594
+        ],
+        "20": [
+          -568.2278888085955,
+          339.6508593359371
+        ]
+      },
+      "p_one_sided_block10": 0.6911544227886057,
+      "holm_p": 1.0
+    },
+    "ridge:crudebert-finbert": {
+      "n": 128,
+      "mean": 97.69335234375029,
+      "ci95": {
+        "5": [
+          -138.8928517382799,
+          367.6572531445309
+        ],
+        "10": [
+          -134.63707966796824,
+          351.23086957031364
+        ],
+        "20": [
+          -144.25113955078135,
+          355.98627728515754
+        ]
+      },
+      "p_one_sided_block10": 0.20539730134932535,
+      "holm_p": 1.0
+    },
+    "ridge:finbert-news_metadata": {
+      "n": 128,
+      "mean": -177.6653054687504,
+      "ci95": {
+        "5": [
+          -417.16295814453207,
+          22.560591738281296
+        ],
+        "10": [
+          -409.5653549023441,
+          23.86007523437517
+        ],
+        "20": [
+          -372.0398867968754,
+          18.213456386718754
+        ]
+      },
+      "p_one_sided_block10": 0.9330334832583708,
+      "holm_p": 1.0
+    },
+    "ridge:crudebert-news_metadata": {
+      "n": 128,
+      "mean": -79.97195312500014,
+      "ci95": {
+        "5": [
+          -443.54354054687553,
+          237.30901560546906
+        ],
+        "10": [
+          -412.45793966796896,
+          232.5482328320311
+        ],
+        "20": [
+          -382.4942590429696,
+          238.6605376757814
+        ]
+      },
+      "p_one_sided_block10": 0.672663668165917,
+      "holm_p": 1.0
+    },
+    "gru:finbert-price_only": {
+      "n": 128,
+      "mean": 94.2044750000001,
+      "ci95": {
+        "5": [
+          -86.54474445312493,
+          284.09775042968766
+        ],
+        "10": [
+          -134.04910208984364,
+          328.5638076367188
+        ],
+        "20": [
+          -135.95140898437495,
+          352.68748947265607
+        ]
+      },
+      "p_one_sided_block10": 0.2193903048475762,
+      "holm_p": 1.0
+    },
+    "gru:crudebert-price_only": {
+      "n": 128,
+      "mean": 44.51789140624955,
+      "ci95": {
+        "5": [
+          -93.0676986914068,
+          186.2472465820309
+        ],
+        "10": [
+          -92.53712037109436,
+          193.75717654296804
+        ],
+        "20": [
+          -86.10312218750049,
+          194.898904277343
+        ]
+      },
+      "p_one_sided_block10": 0.25687156421789104,
+      "holm_p": 1.0
+    },
+    "gru:crudebert-finbert": {
+      "n": 128,
+      "mean": -49.68658359375057,
+      "ci95": {
+        "5": [
+          -205.26115742187582,
+          96.7078946679681
+        ],
+        "10": [
+          -205.37967107421943,
+          89.50799451171814
+        ],
+        "20": [
+          -189.45497126953236,
+          87.42642587890572
+        ]
+      },
+      "p_one_sided_block10": 0.7396301849075462,
+      "holm_p": 1.0
+    },
+    "gru:finbert-news_metadata": {
+      "n": 128,
+      "mean": 44.22362265625027,
+      "ci95": {
+        "5": [
+          -94.94185480468737,
+          202.93909994140657
+        ],
+        "10": [
+          -104.62495015624975,
+          219.3874164257813
+        ],
+        "20": [
+          -103.85875886718718,
+          231.9653330664067
+        ]
+      },
+      "p_one_sided_block10": 0.3028485757121439,
+      "holm_p": 1.0
+    },
+    "gru:crudebert-news_metadata": {
+      "n": 128,
+      "mean": -5.4629609375002985,
+      "ci95": {
+        "5": [
+          -136.8956246289065,
+          112.88871990234372
+        ],
+        "10": [
+          -120.40260027343783,
+          101.64668806640569
+        ],
+        "20": [
+          -104.36547810546907,
+          96.18198070312452
+        ]
+      },
+      "p_one_sided_block10": 0.5427286356821589,
+      "holm_p": 1.0
+    },
+    "bigru:finbert-price_only": {
+      "n": 128,
+      "mean": -48.20061406249988,
+      "ci95": {
+        "5": [
+          -253.38343216796892,
+          152.78672890624938
+        ],
+        "10": [
+          -266.69645433593723,
+          139.87241296875013
+        ],
+        "20": [
+          -257.7879563476549,
+          131.26016552734328
+        ]
+      },
+      "p_one_sided_block10": 0.6921539230384808,
+      "holm_p": 1.0
+    },
+    "bigru:crudebert-price_only": {
+      "n": 128,
+      "mean": 81.73510937500026,
+      "ci95": {
+        "5": [
+          -122.56222748046808,
+          275.29332210937497
+        ],
+        "10": [
+          -96.30050890624979,
+          243.62331419921898
+        ],
+        "20": [
+          -67.8266150781244,
+          225.70568947265593
+        ]
+      },
+      "p_one_sided_block10": 0.18140929535232383,
+      "holm_p": 1.0
+    },
+    "bigru:crudebert-finbert": {
+      "n": 128,
+      "mean": 129.93572343750012,
+      "ci95": {
+        "5": [
+          6.327029179687773,
+          306.5395610546873
+        ],
+        "10": [
+          12.579890488281304,
+          313.07633564453056
+        ],
+        "20": [
+          14.94666355468789,
+          300.2399799218749
+        ]
+      },
+      "p_one_sided_block10": 0.06346826586706647,
+      "holm_p": 0.9520239880059971
+    },
+    "bigru:finbert-news_metadata": {
+      "n": 128,
+      "mean": -19.815234375000024,
+      "ci95": {
+        "5": [
+          -63.06299746093767,
+          17.74640505859387
+        ],
+        "10": [
+          -67.0945938281253,
+          19.487774882812754
+        ],
+        "20": [
+          -64.30687111328157,
+          22.3470679687504
+        ]
+      },
+      "p_one_sided_block10": 0.8200899550224887,
+      "holm_p": 1.0
+    },
+    "bigru:crudebert-news_metadata": {
+      "n": 128,
+      "mean": 110.1204890625001,
+      "ci95": {
+        "5": [
+          -24.9542561328123,
+          309.742383261719
+        ],
+        "10": [
+          -27.627681289062377,
+          311.90396755859405
+        ],
+        "20": [
+          -26.060149238281088,
+          307.3414982226563
+        ]
+      },
+      "p_one_sided_block10": 0.12343828085957022,
+      "holm_p": 1.0
+    }
+  },
+  "versus_flat": {
+    "ridge:price_only": {
+      "n": 128,
+      "mean": 231.33300937500042,
+      "ci95": {
+        "5": [
+          0.40845248046852256,
+          467.1581058203135
+        ],
+        "10": [
+          14.654065273438757,
+          480.847883417969
+        ],
+        "20": [
+          16.6001479882812,
+          458.3869894140629
+        ]
+      },
+      "p_one_sided_block10": 0.03248375812093953,
+      "holm_p": 0.38980509745127434
+    },
+    "ridge:news_metadata": {
+      "n": 128,
+      "mean": 192.57425156249968,
+      "ci95": {
+        "5": [
+          -145.7960277343755,
+          529.2534661914048
+        ],
+        "10": [
+          -172.66064240234357,
+          537.9589423242184
+        ],
+        "20": [
+          -115.92007320312538,
+          495.8972592773433
+        ]
+      },
+      "p_one_sided_block10": 0.13093453273363317,
+      "holm_p": 1.0
+    },
+    "ridge:finbert": {
+      "n": 128,
+      "mean": 14.908946093749286,
+      "ci95": {
+        "5": [
+          -234.1473231835945,
+          277.44603974609277
+        ],
+        "10": [
+          -250.84923556640732,
+          263.53206636718687
+        ],
+        "20": [
+          -217.99571578125128,
+          260.8176358398436
+        ]
+      },
+      "p_one_sided_block10": 0.44877561219390305,
+      "holm_p": 1.0
+    },
+    "ridge:crudebert": {
+      "n": 128,
+      "mean": 112.60229843749954,
+      "ci95": {
+        "5": [
+          -172.1691604101556,
+          403.99830132812474
+        ],
+        "10": [
+          -226.21447029296897,
+          433.1580684179686
+        ],
+        "20": [
+          -248.00821349609407,
+          462.5135666015627
+        ]
+      },
+      "p_one_sided_block10": 0.2448775612193903,
+      "holm_p": 1.0
+    },
+    "gru:price_only": {
+      "n": 128,
+      "mean": 10.867250000000325,
+      "ci95": {
+        "5": [
+          -107.34957333984359,
+          116.58055625000028
+        ],
+        "10": [
+          -98.04153621093721,
+          107.14509125000001
+        ],
+        "20": [
+          -82.73211525390582,
+          100.98217816406282
+        ]
+      },
+      "p_one_sided_block10": 0.44227886056971516,
+      "holm_p": 1.0
+    },
+    "gru:news_metadata": {
+      "n": 128,
+      "mean": 60.84810234375016,
+      "ci95": {
+        "5": [
+          -110.30171990234399,
+          237.2389205468749
+        ],
+        "10": [
+          -86.64711728515594,
+          204.5099460742191
+        ],
+        "20": [
+          -58.16937095703104,
+          184.64496570312497
+        ]
+      },
+      "p_one_sided_block10": 0.2193903048475762,
+      "holm_p": 1.0
+    },
+    "gru:finbert": {
+      "n": 128,
+      "mean": 105.07172500000041,
+      "ci95": {
+        "5": [
+          -76.49939121093709,
+          284.763277714845
+        ],
+        "10": [
+          -83.09748611328078,
+          309.42779404296914
+        ],
+        "20": [
+          -79.23041458984365,
+          316.7151000000008
+        ]
+      },
+      "p_one_sided_block10": 0.14742628685657172,
+      "holm_p": 1.0
+    },
+    "gru:crudebert": {
+      "n": 128,
+      "mean": 55.385141406249886,
+      "ci95": {
+        "5": [
+          -82.04026888671908,
+          194.77239128906257
+        ],
+        "10": [
+          -72.42963189453108,
+          185.0261595898437
+        ],
+        "20": [
+          -48.138341289062424,
+          172.23290369140557
+        ]
+      },
+      "p_one_sided_block10": 0.1629185407296352,
+      "holm_p": 1.0
+    },
+    "bigru:price_only": {
+      "n": 128,
+      "mean": 84.40315078124951,
+      "ci95": {
+        "5": [
+          -109.28715558593929,
+          272.2961714257807
+        ],
+        "10": [
+          -74.7496254882808,
+          245.0177170703121
+        ],
+        "20": [
+          -42.22550378906284,
+          204.13221333984276
+        ]
+      },
+      "p_one_sided_block10": 0.16041979010494753,
+      "holm_p": 1.0
+    },
+    "bigru:news_metadata": {
+      "n": 128,
+      "mean": 56.01777109374966,
+      "ci95": {
+        "5": [
+          -231.94414960937567,
+          306.5819260742179
+        ],
+        "10": [
+          -224.61442499999998,
+          304.32821511718726
+        ],
+        "20": [
+          -207.03528267578096,
+          273.3318934960932
+        ]
+      },
+      "p_one_sided_block10": 0.35332333833083457,
+      "holm_p": 1.0
+    },
+    "bigru:finbert": {
+      "n": 128,
+      "mean": 36.20253671874963,
+      "ci95": {
+        "5": [
+          -238.47275404296823,
+          280.27165806640534
+        ],
+        "10": [
+          -231.60531162109356,
+          277.1891860742179
+        ],
+        "20": [
+          -209.75741609375007,
+          244.51799703125027
+        ]
+      },
+      "p_one_sided_block10": 0.4102948525737131,
+      "holm_p": 1.0
+    },
+    "bigru:crudebert": {
+      "n": 128,
+      "mean": 166.13826015624977,
+      "ci95": {
+        "5": [
+          -92.50734736328161,
+          404.601034082031
+        ],
+        "10": [
+          -69.47136656249911,
+          381.51010496093716
+        ],
+        "20": [
+          -25.919080527344086,
+          338.2192702343742
+        ]
+      },
+      "p_one_sided_block10": 0.0734632683658171,
+      "holm_p": 0.8080959520239881
+    }
+  },
+  "bootstrap": {
+    "kind": "paired stationary by session",
+    "blocks": [
+      5,
+      10,
+      20
+    ],
+    "draws": 2000,
+    "seed_base": 20261120,
+    "holm_families": {
+      "paired_inputs": 15,
+      "versus_flat": 12
+    }
+  },
+  "sharpe_reason": "Capital, collateral, funding and risk-free return are not defined."
+}

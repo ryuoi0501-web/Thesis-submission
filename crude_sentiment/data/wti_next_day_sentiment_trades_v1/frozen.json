@@ -1,0 +1,137 @@
+{
+  "n_train": 141,
+  "last_training_target": "2023-06-30",
+  "window": 5,
+  "horizon_used": 1,
+  "training_periods": [
+    [
+      "2022-07-01",
+      "2023-03-07"
+    ],
+    [
+      "2023-05-02",
+      "2023-06-30"
+    ]
+  ],
+  "calendar": {
+    "validation": [
+      "2023-07-03",
+      "2023-09-29"
+    ],
+    "test": [
+      "2023-10-02",
+      "2024-04-05"
+    ]
+  },
+  "finbert_archived_revision": "5fcfed04a2ca89adf4170ec0a4715103ed7745db",
+  "threshold_multiplier": 1.0,
+  "threshold_reference_bps": 3.3,
+  "cost_bps": [
+    0.0,
+    3.3,
+    6.6
+  ],
+  "barrels_per_trade": 1000,
+  "threshold_sensitivity": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "units": {
+    "ridge": {
+      "price_only": {
+        "kind": "ridge",
+        "branch": "price",
+        "sentiment": "price_only",
+        "file": "data/wti_next_day_sentiment_trades_v1/ridge_price_only.safetensors"
+      },
+      "news_metadata": {
+        "kind": "ridge",
+        "branch": "price",
+        "sentiment": "zero",
+        "file": "data/wti_next_day_sentiment_trades_v1/ridge_news_metadata.safetensors"
+      },
+      "finbert": {
+        "kind": "ridge",
+        "branch": "price",
+        "sentiment": "finbert_mean",
+        "file": "data/wti_next_day_sentiment_trades_v1/ridge_finbert.safetensors"
+      },
+      "crudebert": {
+        "kind": "ridge",
+        "branch": "price",
+        "sentiment": "mean",
+        "file": "data/wti_next_day_sentiment_trades_v1/ridge_crudebert.safetensors"
+      }
+    },
+    "gru": {
+      "price_only": {
+        "kind": "gru",
+        "branch": "price",
+        "sentiment": "price_only",
+        "file": "data/wti_forecast_weights/h3_gru_price_price_only.safetensors"
+      },
+      "news_metadata": {
+        "kind": "gru",
+        "branch": "price",
+        "sentiment": "zero",
+        "file": "data/wti_forecast_weights/h3_gru_price_zero.safetensors"
+      },
+      "finbert": {
+        "kind": "gru",
+        "branch": "price",
+        "sentiment": "finbert_mean",
+        "file": "data/wti_next_day_sentiment_trades_v1/gru_finbert.safetensors"
+      },
+      "crudebert": {
+        "kind": "gru",
+        "branch": "price",
+        "sentiment": "mean",
+        "file": "data/wti_forecast_weights/h3_gru_price_mean.safetensors"
+      }
+    },
+    "bigru": {
+      "price_only": {
+        "kind": "bigru",
+        "branch": "price",
+        "sentiment": "price_only",
+        "file": "data/wti_forecast_weights/h1_bigru_price_price_only.safetensors"
+      },
+      "news_metadata": {
+        "kind": "bigru",
+        "branch": "price",
+        "sentiment": "zero",
+        "file": "data/wti_forecast_weights/h1_bigru_price_zero.safetensors"
+      },
+      "finbert": {
+        "kind": "bigru",
+        "branch": "price",
+        "sentiment": "finbert_mean",
+        "file": "data/wti_next_day_sentiment_trades_v1/bigru_finbert.safetensors"
+      },
+      "crudebert": {
+        "kind": "bigru",
+        "branch": "price",
+        "sentiment": "mean",
+        "file": "data/wti_forecast_weights/h1_bigru_price_mean.safetensors"
+      }
+    }
+  },
+  "sha256": {
+    "data/wti_next_day_sentiment_trades_v1/ridge_price_only.safetensors": "7888de6e717e27459651e92e685996ad3f1365271083a05e2f761d9fc9c72f2f",
+    "data/wti_next_day_sentiment_trades_v1/ridge_news_metadata.safetensors": "1bec9db52f9e59a950663d9b207e42e0df2f513fb97c09e0e88c09a693095226",
+    "data/wti_next_day_sentiment_trades_v1/ridge_finbert.safetensors": "0b7303171069aa18e12da32845c705244a32f4aecad0402d5e6cf184d6a480de",
+    "data/wti_next_day_sentiment_trades_v1/ridge_crudebert.safetensors": "16536d9b366d477b82f9a5bced1d94dc72c917be55e3cdfc042fbe08454c39e4",
+    "data/wti_forecast_weights/h3_gru_price_price_only.safetensors": "ac4caeefb26a02520ffe319e88cf75a86acd4349788aa01c60faf7dbc42e36fe",
+    "data/wti_forecast_weights/h3_gru_price_zero.safetensors": "489669585eb68712b8fe4b2e054c7cc2973de294bfe752741b3cff076b61cda1",
+    "data/wti_next_day_sentiment_trades_v1/gru_finbert.safetensors": "332e944ec5523034a1e0dcf0afdcbc580ebe4c5042967c062473728e8c28022a",
+    "data/wti_forecast_weights/h3_gru_price_mean.safetensors": "8a2801098a79e344b1ffd4783247e6eda7b3c78ed29ce8cd1062bb0a97031154",
+    "data/wti_forecast_weights/h1_bigru_price_price_only.safetensors": "8b829a42430a01add9b1d8fb5aa9fda6ed293ebc633686b56b3390b84623a6cf",
+    "data/wti_forecast_weights/h1_bigru_price_zero.safetensors": "1daaa13a0f525eb9c732f1c10bbaea0e85d11d768d59cd3ff3ca653e915e3570",
+    "data/wti_next_day_sentiment_trades_v1/bigru_finbert.safetensors": "48f5382f6b60171cb882371ba96085c2b27718bb41bda2eb7b644b28ae06b909",
+    "data/wti_forecast_weights/h1_bigru_price_mean.safetensors": "e12e6dbf296b45ed8df4ae9b25cb8adc9b5f40905cff1761e2160da50acf2f92"
+  }
+}

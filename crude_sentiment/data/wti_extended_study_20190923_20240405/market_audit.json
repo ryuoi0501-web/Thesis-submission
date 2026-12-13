@@ -1,0 +1,16 @@
+{
+  "checked_utc": "2026-11-19T00:29:24.705864+00:00",
+  "source_url": "https://www.eia.gov/dnav/pet/hist_xls/RCLC1d.xls",
+  "official_table": "https://www.eia.gov/dnav/pet/pet_pri_fut_s1_d.htm",
+  "download_sha256": "605cfa3c837a64fd58545f9439d5404c90124f8f9a38f38730d09f7590770a82",
+  "existing_workbook_sha256": "fe40a6bfe9e1cc14a4349ceb64d225d5afaf7f750137e07a9f1681b42670ce8c",
+  "data_table_equal_existing": true,
+  "n_workbook_rows_including_header_rows": 10185,
+  "last_date": "2024-04-05",
+  "last_price": 86.91,
+  "instrument": "EIA NYMEX WTI prompt-month Contract 1 representative series, no contract identifiers or actual fill",
+  "source_statement": "EIA reports NYMEX futures prices after 2024-04-05 are unavailable",
+  "individual_contract_source": "https://www.cmegroup.com/market-data/cme-group-continuous-price-series.html",
+  "individual_contract_note": "CME identifies contract and next roll date; historical DataMine terms and entitlement not verified, not acquired",
+  "caveat": "same-day representative series is not executable prices, does not reconstruct individual-contract roll or spreads"
+}

@@ -1,0 +1,24 @@
+{
+  "paper_url": "https://www.scitepress.org/Papers/2023/117496/117496.pdf",
+  "paper_sections": [
+    "3.1.1",
+    "3.4.1",
+    "3.4.2",
+    "4.2"
+  ],
+  "reported_headline_corpus_start": "2000-01-01",
+  "reported_headline_corpus_end": "2021-04-01",
+  "reported_training_example_dates": "unavailable separately; training labels were derived from the news corpus",
+  "historical_revision": "269c37e68ea7f0aaea31c8cfcac24c774f55f524",
+  "historical_revision_date_utc": "2021-12-13T20:50:05Z",
+  "model_api_repository_created_utc": "2022-03-02T23:29:04Z",
+  "weight_metadata_url": "https://huggingface.co/Captain-1337/CrudeBERT/blob/269c37e68ea7f0aaea31c8cfcac24c774f55f524/crude_bert_model.bin",
+  "weights_sha256": "b1982ba549a71dae81f617b9f6339f3300813a3ebd7a1939506edc7997a0dcfd",
+  "historical_config_sha256": "f5ff266af72b8be656b68da01178deca9cad67e1b747d9717ec5fbf5510ec5ce",
+  "used_config_sha256": "b23cf53460153731d73a6192ffe1f1f511afceae2457877c2203889434284078",
+  "config_json_equal": true,
+  "score_job_sha256": "ba7a068cf64ad7e846d0461602bdaf5dded153bc9cf5554af9bbe5c72f716337",
+  "used_vocab_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+  "guard_expansion_start": "2022-07-01",
+  "scope": "Chronology for the exact weights and documented CrudeBERT corpus. The file-level full training set and article availability times are unavailable."
+}

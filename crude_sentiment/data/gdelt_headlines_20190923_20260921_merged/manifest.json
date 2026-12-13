@@ -1,0 +1,24 @@
+{
+  "caveat": "deferred and abandoned batches preserved as incomplete; UTC batch date is not publication time",
+  "exports_sha256": {
+    "coverage.csv": "fa4a03c911a033c161bdbc0e09d36dcc3c35d170f86a9cb9ada2f525b46931cc",
+    "headline_hashes.csv": "677ba185889715a43092f9b43a0c7bffc3e7aa86d20f71533a0ea9ee26646a05"
+  },
+  "first": "2019-09-23",
+  "last": "2026-09-21",
+  "selected": 9803,
+  "selection": "chronological whole-period normalized URL or title deduplication",
+  "version": 1,
+  "news_release": {
+    "algorithm": "SHA-256",
+    "encoding": "UTF-8",
+    "input": "headline text exactly as stored in the private source CSV, with no normalization and no salt",
+    "records": 9803,
+    "retained_columns": [
+      "index",
+      "headline_sha256",
+      "batch_date_utc"
+    ],
+    "article_urls_included": false
+  }
+}
