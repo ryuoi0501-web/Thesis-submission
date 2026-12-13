@@ -11,7 +11,7 @@ The standard reproduction runs from the preserved daily sentiment aggregates. Op
 
 ## Reproduce the results
 
-Use Linux or Windows with WSL2, Python 3.12, and a CPU. You need read access to this private repository. The repository includes price data, headline hashes with sentiment scores, daily sentiment aggregates, and trained forecasting models. After installing dependencies, you can run the reproduction offline.
+Use Linux or Windows with WSL2, Python 3.12, and a CPU. The repository includes price data, headline hashes with sentiment scores, daily sentiment aggregates, and trained forecasting models. After installing dependencies, you can run the reproduction offline.
 
 ```bash
 git clone --single-branch --branch main https://github.com/ryuoi0501-web/Thesis-submission.git
